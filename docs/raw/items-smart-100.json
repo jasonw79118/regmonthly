@@ -1,12 +1,1406 @@
 [
   {
+    "category": "Compliance Watch",
+    "source": "ABA",
+    "title": "This Cybersecurity Awareness Month, help your bank stay ahead of evolving threats with expert-led learning opportunities and practical resources from ABA. See what's new",
+    "published_at": "2026-10-31T00:00:00Z",
+    "url": "https://www.aba.com/banking-topics/technology/cybersecurity/national-cybersecurity-awareness",
+    "summary": "National Cybersecurity Awareness Month occurs every October as a national campaign designed to increase the public's awareness of cybersecurity and cyber crime issues.",
+    "smart_index": 1
+  },
+  {
+    "category": "OFAC",
+    "source": "Treasury",
+    "title": "Statements & Remarks",
+    "published_at": "2026-10-30T18:45:00Z",
+    "url": "https://home.treasury.gov/news/press-releases/statements-remarks",
+    "summary": "The Department of the Treasury manages federal finances, collects taxes and duties, enforces finance and tax laws, and protects the nation's financial systems.",
+    "smart_index": 2
+  },
+  {
+    "category": "Banking",
+    "source": "FDIC",
+    "title": "FDIC Board of Directors Approve New Action",
+    "published_at": "2026-10-30T18:09:02Z",
+    "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/430eba6",
+    "summary": "BOARD MEETING | OCTOBER 30, 2026 FDIC Board of Directors Approve New Action By notational vote, the Federal Deposit Insurance Corporation's Board of Directors today unanimously approved the following matter. Materials and information related to this Board action are available on the Board Matters webpage . Notice of Proposed Rulemaking: Large-Bank Deposit Insurance Determinati…",
+    "smart_index": 3
+  },
+  {
+    "category": "OFAC",
+    "source": "FinCEN",
+    "title": "Financial Action Task Force Identifies Jurisdictions with Anti-Money Laundering, Combating the Financing of Terrorism, and Counter-Proliferation Finance Deficiencies",
+    "published_at": "2026-10-30T12:00:00Z",
+    "url": "https://www.fincen.gov/news/news-releases/financial-action-task-force-identifies-jurisdictions-anti-money-laundering-6",
+    "summary": "WASHINGTON—The Financial Crimes Enforcement Network (FinCEN) is informing U.S.",
+    "smart_index": 4
+  },
+  {
+    "category": "OFAC",
+    "source": "FinCEN",
+    "title": "FinCEN Issues Alert and Notice to Support New Fraud Prevention Measures in Minnesota",
+    "published_at": "2026-10-30T12:00:00Z",
+    "url": "https://www.fincen.gov/news/news-releases/fincen-issues-alert-and-notice-support-new-fraud-prevention-measures-minnesota",
+    "summary": "In Minnesota, alongside other senior U.S. officials, U.S. Secretary of the Treasury Scott Bessent today announced several initiatives to combat the rampant fraud that has wasted billions of dollars in Minnesota. As part of the White House Task Force to Eliminate Fraud, Treasury continues to work tirelessly to protect American taxpayer dollars and restore integrity to federal b…",
+    "smart_index": 5
+  },
+  {
+    "category": "Compliance Watch",
+    "source": "ABA",
+    "title": "FinCEN issues guidance on cross-border payments, charities",
+    "published_at": "2026-10-30T05:00:00Z",
+    "url": "https://bankingjournal.aba.com/2026/10/fincen-issues-guidance-on-cross-border-payments-charities/",
+    "summary": "",
+    "smart_index": 6
+  },
+  {
+    "category": "Banking",
+    "source": "FDIC",
+    "title": "FDIC Board Approves Notice of Proposed Rulemaking for Large-Bank Deposit Insurance Determination Modernization",
+    "published_at": "2026-10-30T00:00:00Z",
+    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-notice-proposed-rulemaking-large-bank-deposit",
+    "summary": "FDIC Board of Directors today approved a notice of proposed rulemaking that would rescind the FDIC’s part 370 recordkeeping rule (part 370)",
+    "smart_index": 7
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+    "published_at": "2026-10-30T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22223/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
+    "summary": "This rule amends, suspends, or removes Standard Instrument Approach Procedures (SIAPs) and associated Takeoff Minimums and Obstacle Departure Procedures for operations at certain airports. These regulatory actions are needed because of the adoption of new or revised criteria, or because of changes occurring in the National Airspace System, such as the commissioning of new navi…",
+    "fr_tags": [
+      "agency:federal-aviation-administration",
+      "agency:transportation-department",
+      "type:rule"
+    ],
+    "fedreg_document_number": "2026-22223",
+    "smart_index": 8
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+    "published_at": "2026-10-30T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22222/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
+    "summary": "This rule establishes, amends, suspends, or removes Standard Instrument Approach Procedures (SIAPS) and associated Takeoff Minimums and Obstacle Departure procedures (ODPs) for operations at certain airports. These regulatory actions are needed because of the adoption of new or revised criteria, or because of changes occurring in the National Airspace System, such as the commi…",
+    "fr_tags": [
+      "agency:federal-aviation-administration",
+      "agency:transportation-department",
+      "type:rule"
+    ],
+    "fedreg_document_number": "2026-22222",
+    "smart_index": 9
+  },
+  {
+    "category": "Payments",
+    "source": "FRB Payments",
+    "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
+    "published_at": "2026-10-29T20:30:00Z",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
+    "summary": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
+    "smart_index": 10
+  },
+  {
+    "category": "Banking",
+    "source": "FRB",
+    "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
+    "published_at": "2026-10-29T20:30:00Z",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
+    "summary": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
+    "smart_index": 11
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "CPMI publishes analysis on how central banks support payment system safety and efficiency and trust in money in the rapidly changing payments ecosystem",
+    "published_at": "2026-10-29T00:00:00Z",
+    "url": "https://www.bis.org/media-releases/20261029-cpmi-publishes-analysis-how-central-banks-support-payment-system-safety-and-efficiency-and",
+    "summary": "A new report by the BIS Committee on Payments and Market Infrastructures (CPMI) examines how technological innovation, changing user demand and the emergence of new types of payment service providers and arrangements are transforming payment systems.",
+    "smart_index": 12
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Statistical release: BIS international banking statistics and global liquidity indicators at end-June 2026",
+    "published_at": "2026-10-29T00:00:00Z",
+    "url": "https://www.bis.org/publications/202610-commentary-ibs-gli",
+    "summary": "",
+    "smart_index": 13
+  },
+  {
+    "category": "Banking",
+    "source": "OCC",
+    "title": "OCC Raises Concerns with California's Climate Disclosure Laws",
+    "published_at": "2026-10-29T00:00:00Z",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-95.html",
+    "summary": "",
+    "smart_index": 14
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Chile's September 2026 Monetary Policy Report",
+    "published_at": "2026-10-29T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261029-chiles-september-2026-monetary-policy-report",
+    "summary": "Presentation by Ms Rosanna Costa, Governor of the Central Bank of Chile, of the Monetary Policy Report before the Honorable Senate of the Republic, Santiago de Chile, 9 September 2026.",
+    "smart_index": 15
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Economic resilience, thinner buffers, emerging risks globally - where does India stand?",
+    "published_at": "2026-10-29T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261029-economic-resilience-thinner-buffers-emerging-risks-globally-where-does-india-stand",
+    "summary": "Address by Dr Poonam Gupta, Deputy Governor of the Reserve Bank of India, at the Business Standard BFSI (Banking, financial services and insurance) Insight Summit, Mumbai, 28 October 2026.",
+    "smart_index": 16
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Connecting sustainable finance with climate-resilient growth",
+    "published_at": "2026-10-29T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261029-connecting-sustainable-finance-climate-resilient-growth",
+    "summary": "Remarks by Mr Arthur Yuen, Deputy Chief Executive of the Hong Kong Monetary Authority, at One Earth Summit 2026, Hong Kong, 28 October 2026.",
+    "smart_index": 17
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Deposit insurance in a changing financial landscape",
+    "published_at": "2026-10-29T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261029-deposit-insurance-changing-financial-landscape",
+    "summary": "Speech by Mr Pablo Hernández de Cos, General Manager of the BIS, at the IADI Conference, 29 October 2026.",
+    "smart_index": 18
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Personnel Management in Agencies: Strategic Human Capital Management",
+    "published_at": "2026-10-29T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22093/personnel-management-in-agencies-strategic-human-capital-management",
+    "summary": "The Office of Personnel Management (OPM) is issuing a final rule to modernize the framework governing personnel management and strategic human capital management in Federal agencies. This rule amends the regulatory framework for personnel management in Federal agencies to streamline human capital planning and reporting requirements, strengthen the authority of agency Chief Hum…",
+    "fr_tags": [
+      "agency:personnel-management-office",
+      "type:rule"
+    ],
+    "fedreg_document_number": "2026-22093",
+    "smart_index": 19
+  },
+  {
+    "category": "Banking",
+    "source": "FRB",
+    "title": "Federal Reserve issues FOMC statement",
+    "published_at": "2026-10-28T18:00:00Z",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "summary": "Federal Reserve issues FOMC statement",
+    "smart_index": 20
+  },
+  {
+    "category": "Payments",
+    "source": "FRB Payments",
+    "title": "Federal Reserve issues FOMC statement",
+    "published_at": "2026-10-28T18:00:00Z",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    "summary": "Federal Reserve issues FOMC statement",
+    "smart_index": 21
+  },
+  {
+    "category": "Payments",
+    "source": "NACHA",
+    "title": "ACH by the Numbers: Growth Today and Opportunity Ahead for Businesses",
+    "published_at": "2026-10-28T00:00:00Z",
+    "url": "https://www.nacha.org/news/ach-numbers-growth-today-and-opportunity-ahead-businesses",
+    "summary": "",
+    "smart_index": 22
+  },
+  {
+    "category": "Payments",
+    "source": "NACHA",
+    "title": "Practical Steps for Corporate Payment Practitioners to Reduce Credit-Push Payments Fraud",
+    "published_at": "2026-10-28T00:00:00Z",
+    "url": "https://www.nacha.org/news/practical-steps-corporate-payment-practitioners-reduce-credit-push-payments-fraud",
+    "summary": "",
+    "smart_index": 23
+  },
+  {
+    "category": "Banking",
+    "source": "FRB",
+    "title": "News & Events",
+    "published_at": "2026-10-28T00:00:00Z",
+    "url": "https://www.federalreserve.gov/newsevents.htm",
+    "summary": "The Federal Reserve Board of Governors in Washington DC.",
+    "smart_index": 24
+  },
+  {
+    "category": "Banking",
+    "source": "FRB",
+    "title": "2026 FOMC",
+    "published_at": "2026-10-28T00:00:00Z",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press-fomc.htm",
+    "summary": "The Federal Reserve Board of Governors in Washington DC.",
+    "smart_index": 25
+  },
+  {
+    "category": "Payments",
+    "source": "FRB Payments",
+    "title": "News & Events",
+    "published_at": "2026-10-28T00:00:00Z",
+    "url": "https://www.federalreserve.gov/newsevents.htm",
+    "summary": "The Federal Reserve Board of Governors in Washington DC.",
+    "smart_index": 26
+  },
+  {
+    "category": "Payments",
+    "source": "FRB Payments",
+    "title": "2026 FOMC",
+    "published_at": "2026-10-28T00:00:00Z",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press-fomc.htm",
+    "summary": "The Federal Reserve Board of Governors in Washington DC.",
+    "smart_index": 27
+  },
+  {
+    "category": "OFAC",
+    "source": "OFAC",
+    "title": "North Korea Designations; Democratic Republic of the Congo-related Designations",
+    "published_at": "2026-10-28T00:00:00Z",
+    "url": "https://ofac.treasury.gov/recent-actions/20261028",
+    "summary": "",
+    "smart_index": 28
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Taking action for nature - investing in economic resilience and prosperity",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261027-taking-action-nature-investing-economic-resilience-and-prosperity",
+    "summary": "Keynote speech by Mr Frank Elderson, Member of the Executive Board of the European Central Bank and Vice-Chair of the Supervisory Board of the European Central Bank, at the COP17 Finance and Biodiversity Day, Yerewan, 26 October 2026.",
+    "smart_index": 29
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Building AI on credit: structures and spillovers",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://www.bis.org/publications/bulletin-140-building-ai-credit--structures-and-spillovers",
+    "summary": "Capital expenditure to build artificial intelligence (AI) infrastructure is growing fast, and a rising share is financed with long-term debt and through complex off-balance sheet arrangements.",
+    "smart_index": 30
+  },
+  {
+    "category": "Banking",
+    "source": "OCC",
+    "title": "Comptroller Gould Discusses Efforts to Support Community Banks",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-94.html",
+    "summary": "",
+    "smart_index": 31
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Proposed Agency Information Collection Activities; Comment Request",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21841/proposed-agency-information-collection-activities-comment-request",
+    "summary": "In accordance with the requirements of the Paperwork Reduction Act of 1995 (PRA), the OCC, the Board, and the FDIC (the agencies) may not conduct or sponsor, and the respondent is not required to respond to, an information collection unless it displays a currently valid Office of Management and Budget (OMB) control number. The Federal Financial Institutions Examination Council…",
+    "fr_tags": [
+      "agency:comptroller-of-the-currency",
+      "agency:federal-deposit-insurance-corporation",
+      "agency:federal-reserve-system",
+      "agency:treasury-department",
+      "type:notice"
+    ],
+    "fedreg_document_number": "2026-21841",
+    "smart_index": 32
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Scene-setting remarks on digital safety",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261027-scene-setting-remarks-digital-safety",
+    "summary": "Remarks by Ms Daranee Saeju, Deputy Governor of the Bank of Thailand, at the World Economic Forum at the International Monetary Fund (IMF)-World Bank Group (WBG) Annual Meetings, Bangkok, 15 October 2026.",
+    "smart_index": 33
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Asia-Pacific and Europe - building resilience and growth in an age of geopolitics and fragmentation",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261027-asia-pacific-and-europe-building-resilience-and-growth-age-geopolitics-and-fragmentation",
+    "summary": "Speech by Mr Olli Rehn, Governor of the Bank of Finland, at the OMFIF (The Official Monetary and Financial Institutions Forum) symposium “Forging growth, trade and investment between Europe and Asia-Pacific”, organised by OMFIF and DZ Bank, Bangkok, 17 October 2026.",
+    "smart_index": 34
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Strength through resilience, adaptability and trust - insurance for a stronger Europe",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261027-strength-through-resilience-adaptability-and-trust-insurance-stronger-europe",
+    "summary": "Speech by Ms Mary-Elizabeth McMunn, Deputy Governor of the Central Bank of Ireland, at Insurance Ireland, Dublin, 22 October 2026.",
+    "smart_index": 35
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Statement to the International Monetary and Financial Committee (IMFC)",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261027-statement-international-monetary-and-financial-committee-imfc",
+    "summary": "Statement by His Excellency Mr Ayman Al-Sayari, Governor of the Saudi Central Bank, to the International Monetary and Financial Committee (IMFC), Bangkok, 17 October 2026.",
+    "smart_index": 36
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "The two-tier system in transition - public foundations, private innovation",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261027-two-tier-system-transition-public-foundations-private-innovation",
+    "summary": "Speech by Ms Chiara Scotti, Deputy Governor of the Bank of Italy, at the meeting of the Institut International d’Études Bancaires (IIEB), Milan, 23 October 2026.",
+    "smart_index": 37
+  },
+  {
+    "category": "Payment Card Networks",
+    "source": "Visa",
+    "title": "Visa, Street Soccer USA and Bank of America to Bring Visa Street Soccer Parks to Every FIFA World Cup 2026™ Host City in the U.S.",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22256.html",
+    "summary": "",
+    "smart_index": 38
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Implementation of HAVANA Act of 2021",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21923/implementation-of-havana-act-of-2021",
+    "summary": "On April 19, 2024, the Department of Justice published an interim final rule to implement the HAVANA Act of 2021. No comments were received on the interim final rule. The HAVANA Act authorizes agency heads to provide payments to certain individuals who have incurred qualifying injuries to the brain. This final rule adopts the interim final rule with minor, non-substantive chan…",
+    "fr_tags": [
+      "agency:justice-department",
+      "type:rule"
+    ],
+    "fedreg_document_number": "2026-21923",
+    "smart_index": 39
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Monetary policy in times of geopolitical tensions and technological disruption",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261027-monetary-policy-times-geopolitical-tensions-and-technological-disruption",
+    "summary": "Speech by Mr Olli Rehn, Governor of the Bank of Finland, at the CEPS Macro group webinar, Helsinki, 20 October 2026.",
+    "smart_index": 40
+  },
+  {
+    "category": "Payment Card Networks",
+    "source": "Visa",
+    "title": "Visa and World Bank Group Announce New Risk-Sharing Initiative to Expand Digital Payments and Financial Inclusion in Emerging Markets",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22731.html",
+    "summary": "",
+    "smart_index": 41
+  },
+  {
+    "category": "Payment Card Networks",
+    "source": "Visa",
+    "title": "Visa Brings Onchain Lending into Everyday Payments",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22721.html",
+    "summary": "",
+    "smart_index": 42
+  },
+  {
+    "category": "Payment Card Networks",
+    "source": "Visa",
+    "title": "Visa to Bring Privacy-Preserving Payments to Canton Network",
+    "published_at": "2026-10-27T00:00:00Z",
+    "url": "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22231.html",
+    "summary": "",
+    "smart_index": 43
+  },
+  {
+    "category": "Banking",
+    "source": "FDIC",
+    "title": "Press Release: FDIC Announces Six Senior Leadership Appointments",
+    "published_at": "2026-10-26T16:00:59Z",
+    "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4307897",
+    "summary": "PRESS RELEASE | OCTOBER 26, 2026 FDIC Announces Six Senior Leadership Appointments WASHINGTON—The Federal Deposit Insurance Corporation (FDIC) today announced the appointment of the following personnel to serve in senior leadership positions: Cynthia Sjoberg Radway has been appointed Deputy to the Chairman and Chief Operating Officer to lead the FDIC’s internal operations. Ms.…",
+    "smart_index": 44
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Rewiring payments - open. Connected. Inclusive.",
+    "published_at": "2026-10-26T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261026-rewiring-payments-open-connected-inclusive",
+    "summary": "Address by Mr Lesetja Kganyago, Governor of the South African Reserve Bank, at the South African Reserve Bank Payments Conference, Pretoria, 20 October 2026.",
+    "smart_index": 45
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Chokepoints in global supply chains: lessons from rare earths and hard disk drives",
+    "published_at": "2026-10-26T00:00:00Z",
+    "url": "https://www.bis.org/publications/bulletin-139-chokepoints-global-supply-chains-lessons-rare-earths-and-hard-disk-drives",
+    "summary": "Concentration and limited substitutability can turn the efficiency gains from global supply chains into vulnerabilities. However, the consequences of chokepoints depend on their underlying nature.",
+    "smart_index": 46
+  },
+  {
+    "category": "Payments",
+    "source": "NACHA",
+    "title": "Payment Hubs Can Help Financial Institutions Modernize Payment Processing",
+    "published_at": "2026-10-26T00:00:00Z",
+    "url": "https://www.nacha.org/news/payment-hubs-can-help-financial-institutions-modernize-payment-processing",
+    "summary": "",
+    "smart_index": 47
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Purpose, perspective and possibility",
+    "published_at": "2026-10-26T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261026-purpose-perspective-and-possibility",
+    "summary": "Speech by Ms Michele Bullock, Governor of the Reserve Bank of Australia, at the University of New England (UNE) Graduation Ceremony, Armidale, 23 October 2026.",
+    "smart_index": 48
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Results of socio-economic development and execution of the republican budget for January–September 2026",
+    "published_at": "2026-10-26T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261021-results-socio-economic-development-and-execution-republican-budget-january-september-2026",
+    "summary": "Report by Mr Yerulan Zhamaubayev, First Deputy Governor of the National Bank of Kazakhstan, at a meeting of the Government of the Republic of Kazakhstan on \"Results of socio-economic development and execution of the republican budget for January–September 2026\", Astana, 13 October 2026.",
+    "smart_index": 49
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Growth with responsibility - the next balance sheet",
+    "published_at": "2026-10-26T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261026-growth-responsibility-next-balance-sheet",
+    "summary": "Special address by Mr Swaminathan J, Deputy Governor of the Reserve Bank of India, at the Financial Express Modern BFSI (Banking, Financial Services, and Insurance) Summit 2026, Mumbai, 15 October 2026.",
+    "smart_index": 50
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "On taxes, credit and growth",
+    "published_at": "2026-10-26T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261007-taxes-credit-and-growth",
+    "summary": "Statement by Mr Dimitar Radev, Governor of the Bulgarian National Bank, Sofia, 25 September 2026.",
+    "smart_index": 51
+  },
+  {
+    "category": "Banking",
+    "source": "FDIC",
+    "title": "FDIC Announces Six Senior Leadership Appointments",
+    "published_at": "2026-10-26T00:00:00Z",
+    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-announces-six-senior-leadership-appointments",
+    "summary": "The Federal Deposit Insurance Corporation (FDIC) today announced the appointment of the following personnel to serve in senior leadership positions.",
+    "smart_index": 52
+  },
+  {
+    "category": "Compliance Watch",
+    "source": "ABA",
+    "title": "ACH Transactions",
+    "published_at": "2026-10-26T00:00:00Z",
+    "url": "https://www.aba.com/banking-topics/payments/ach-transactions",
+    "summary": "Banks that originate ACH transactions will be responsible for working with their clients to determine if certain payments meet the IAT definition.",
+    "smart_index": 53
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "News shocks and inflation: theory and evidence from large oil discoveries",
+    "published_at": "2026-10-23T00:00:00Z",
+    "url": "https://www.bis.org/publications/working-paper-1389-news-shocks-and-inflation-theory-and-evidence-from-large-oil-discoveries",
+    "summary": "We study hownews shocks affect inflation in open economies, using large oil and gas discoveries with realized production lags of at least five years as observable news about future output. Panel local projections show that discoveries raise core consumer prices over the subsequent decade, with about half the increase occurring prior to extraction.",
+    "smart_index": 54
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Part 572; Anthropomorphic Test Devices; Test Device for Human Occupant Restraint 50th Percentile Adult Male Dummy (THOR-50M); Extension of Comment Period",
+    "published_at": "2026-10-23T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21730/part-572-anthropomorphic-test-devices-test-device-for-human-occupant-restraint-50th-percentile-adult",
+    "summary": "In response to a request from the Alliance for Automotive Innovation (Auto Innovators), NHTSA is announcing a 30-day extension of the public comment period for the Supplemental Notice of Proposed Rulemaking (SNPRM) published on September 22, 2026. The SNPRM supplements NHTSA's September 2023 notice of proposed rulemaking to amend NHTSA's regulations to include an advanced cras…",
+    "fr_tags": [
+      "agency:national-highway-traffic-safety-administration",
+      "agency:transportation-department",
+      "type:proposed-rule"
+    ],
+    "fedreg_document_number": "2026-21730",
+    "smart_index": 55
+  },
+  {
+    "category": "Payments",
+    "source": "NACHA",
+    "title": "Third-Party Senders Should be Asking Their Auditors Lots of Questions",
+    "published_at": "2026-10-23T00:00:00Z",
+    "url": "https://www.nacha.org/news/third-party-senders-should-be-asking-their-auditors-lots-questions",
+    "summary": "",
+    "smart_index": 56
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Self-Regulatory Organizations; The Options Clearing Corporation; Notice of Filing of Proposed Rule Change by The Options Clearing Corporation Concerning Revisions to OCC Rule 213-Cybersecurity Obligations",
+    "published_at": "2026-10-23T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21649/self-regulatory-organizations-the-options-clearing-corporation-notice-of-filing-of-proposed-rule",
+    "summary": "",
+    "fr_tags": [
+      "agency:securities-and-exchange-commission",
+      "type:notice"
+    ],
+    "fedreg_document_number": "2026-21649",
+    "smart_index": 57
+  },
+  {
+    "category": "Mortgage",
+    "source": "Fannie Mae",
+    "title": "Applications & Technology",
+    "published_at": "2026-10-23T00:00:00Z",
+    "url": "https://singlefamily.fanniemae.com/applications-technology/applications-technology",
+    "summary": "Fannie Mae is transforming the mortgage industry with applications and technology that streamline the mortgage loan delivery process.",
+    "smart_index": 58
+  },
+  {
+    "category": "OFAC",
+    "source": "FinCEN",
+    "title": "Operation Economic Outcast Targets Iran’s Shadow Fleet Networks",
+    "published_at": "2026-10-21T12:00:00Z",
+    "url": "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-irans-shadow-fleet-networks",
+    "summary": "Today, as part of Operation Economic Outcast, the U.S. Department of the Treasury sanctioned Panama- and Greece-based law firm Karnakis and Karnakis, which has supported illicit Iranian shipping activity for years, indirectly aiding Tehran’s ability to generate revenue to fund its military, weapons, and nuclear programs. Throughout Operation Economic Outcast, Treasury has cont…",
+    "smart_index": 59
+  },
+  {
+    "category": "Banking",
+    "source": "OCC",
+    "title": "OCC Advances U.S. Digital Asset Leadership with Final Rule to Implement GENIUS Act",
+    "published_at": "2026-10-21T00:00:00Z",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html",
+    "summary": "",
+    "smart_index": 60
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Euro liquidity lines and the international monetary system",
+    "published_at": "2026-10-21T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261021-euro-liquidity-lines-and-international-monetary-system",
+    "summary": "Remarks by Philip R Lane, Member of the Executive Board of the European Central Bank, at the CF40-Euro50 luncheon “Monetary system beyond the dollar”, Shanghai, 21 October 2026.",
+    "smart_index": 61
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Improving cross-border payments in a changing geopolitical landscape",
+    "published_at": "2026-10-21T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261021-improving-cross-border-payments-changing-geopolitical-landscape",
+    "summary": "Intervention by Ms Christina Papaconstantinou, Deputy Governor of the Bank of Greece, at a panel “Improving cross-border payments in a changing geopolitical landscape”, at the 10th Conference of Mediterranean Central Banks, organised by the Bank of Spain, Roda de Berà, 2 October 2026.",
+    "smart_index": 62
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Islamic finance for impact - the next measure of success",
+    "published_at": "2026-10-21T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261021-islamic-finance-impact-next-measure-success",
+    "summary": "Special address by Mr Abdul Rasheed Ghaffour, Governor of the Central Bank of Malaysia (Bank Negara Malaysia), at the 21st Kuala Lumpur Islamic Finance Forum (KLIFF) 2026, Kuala Lumpur, 20 October 2026.",
+    "smart_index": 63
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Republican budget for 2027–2029",
+    "published_at": "2026-10-21T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261021-republican-budget-2027-2029",
+    "summary": "Speech by Mr Yerulan Zhamaubayev, First Deputy Governor of the National Bank of Kazakhstan, at the Plenary Session of the Kurultai of the Republic of Kazakhstan regarding the draft law \"Republican budget for 2027–2029”, Astana, 14 October 2026.",
+    "smart_index": 64
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "The courage not to act - moving towards a demand-driven operational mode",
+    "published_at": "2026-10-21T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261021-courage-not-act-moving-towards-demand-driven-operational-mode",
+    "summary": "Speech by Mr Tuomas Välimäki, Board Member of the Bank of Finland, at a Bank of Finland stakeholder event, Helsinki, 14 October 2026.",
+    "smart_index": 65
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Artificial intelligence, monetary policy and financial stability",
+    "published_at": "2026-10-21T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261021-artificial-intelligence-monetary-policy-and-financial-stability",
+    "summary": "Remarks prepared for delivery by Mr Tao Zhang, BIS Chief Representative for Asia and the Pacific, at the Financial Street Forum 2026, Beijing, 20 October 2026.",
+    "smart_index": 66
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Guidance Under Section 355 Concerning Device and Active Trade or Business; Partial Withdrawal",
+    "published_at": "2026-10-21T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/21/2026-21568/guidance-under-section-355-concerning-device-and-active-trade-or-business-partial-withdrawal",
+    "summary": "This document partially withdraws a notice of proposed rulemaking containing proposed regulations regarding the application of the device prohibition and the active trade or business requirement for distributions of controlled corporation stock (or stock and securities) by a distributing corporation without income, gain, or loss. The proposed regulations would affect corporati…",
+    "fr_tags": [
+      "agency:internal-revenue-service",
+      "agency:treasury-department",
+      "type:proposed-rule"
+    ],
+    "fedreg_document_number": "2026-21568",
+    "smart_index": 67
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Bank liquidity regulation and the growth of private credit",
+    "published_at": "2026-10-20T00:00:00Z",
+    "url": "https://www.bis.org/publications/bank-liquidity-regulation-and-growth-private-credit",
+    "summary": "We study the role of bank liquidity regulation in the growth of private credit. Following the introduction of the liquidity coverage ratio (LCR), private credit increases significantly more in U.S. counties with a larger footprint of banks subject to the LCR or of LCR banks with greater initial liquidity shortfalls.",
+    "smart_index": 68
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Transitioning through trust - securing the future of payments",
+    "published_at": "2026-10-20T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261020-transitioning-through-trust-securing-future-payments",
+    "summary": "Speech by Ms Mary-Elizabeth McMunn, Deputy Governor of the Central Bank of Ireland, at the Electronic Money Association Conference, Dublin, 14 October 2026.",
+    "smart_index": 69
+  },
+  {
+    "category": "Payments",
+    "source": "NACHA",
+    "title": "Same Day ACH Growth Propels the ACH Network Forward in Third Quarter of 2026",
+    "published_at": "2026-10-20T00:00:00Z",
+    "url": "https://www.nacha.org/news/same-day-ach-growth-propels-ach-network-forward-third-quarter-2026",
+    "summary": "",
+    "smart_index": 70
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "From climate and nature risks to economic resilience and competitiveness",
+    "published_at": "2026-10-20T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261020-climate-and-nature-risks-economic-resilience-and-competitiveness",
+    "summary": "Keynote speech by Mr Frank Elderson, Member of the Executive Board of the European Central Bank and Vice-Chair of the Supervisory Board of the European Central Bank, at the Green Swan 2026 Conference, Manila, 19 October 2026.",
+    "smart_index": 71
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "IMFC Statement",
+    "published_at": "2026-10-20T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261020-imfc-statement",
+    "summary": "Statement by Ms Christine Lagarde, President of the European Central Bank, at the fifty-fourth meeting of the International Monetary and Financial Committee, IMF Annual Meetings, Bangkok, 17 October 2026.",
+    "smart_index": 72
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Statement - meeting of the Development Committee",
+    "published_at": "2026-10-20T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261020-statement-meeting-development-committee",
+    "summary": "Statement by Mr Fabio Panetta, Governor of the Bank of Italy and Governor of the Constituency of Albania, Greece, Italy, Malta, Portugal, San Marino and Timor-Leste, at the 114th Meeting of the Development Committee (Joint Ministerial Committee of the Boards of Governors of the Bank and the Fund on the Transfer of Real Resources to Developing Countries), Bangkok, 15 October 20…",
+    "smart_index": 73
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "The evolution of bank governance in the EU",
+    "published_at": "2026-10-20T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261016-evolution-bank-governance-eu",
+    "summary": "Remarks by Mr Gabriel Makhlouf, Governor of the Central Bank of Ireland, at the launch of \"The Evolution of Bank Governance in the EU\", Dublin, 9 October 2026.",
+    "smart_index": 74
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Reimagining assurance - harnessing intelligence, resilience and integrity",
+    "published_at": "2026-10-20T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261020-reimagining-assurance-harnessing-intelligence-resilience-and-integrity",
+    "summary": "Opening remarks by Mr Adnan Zaylani Mohamad Zahid, Deputy Governor of the Central Bank of Malaysia (Bank Negara Malaysia), at the 11th ASEAN Central Bank Heads of Internal Audit Network Meeting “Reimagining assurance - harnessing intelligence, resilience and integrity”, Kuala Lumpur, 8 October 2026.",
+    "smart_index": 75
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Economic activity, prices, and monetary policy in Japan",
+    "published_at": "2026-10-20T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261020-economic-activity-prices-and-monetary-policy-japan",
+    "summary": "Speech by Ms Junko Koeda, Member of the Policy Board of the Bank of Japan, at a meeting with local leaders, Kumamoto, 15 October 2026.",
+    "smart_index": 76
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Celebrating 30 years of capital markets development in Uganda",
+    "published_at": "2026-10-20T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261020-celebrating-30-years-capital-markets-development-uganda",
+    "summary": "Speech by Prof Augustus Nuwagaba, Deputy Governor of the Bank of Uganda, at the Capital Markets Authority 30th Anniversary Award Dinner “Celebrating 30 years of capital markets development in Uganda”, Kampala, 25 September 2026.",
+    "smart_index": 77
+  },
+  {
+    "category": "OFAC",
+    "source": "FinCEN",
+    "title": "Treasury Press Release: U.S. Treasury Identifies $270 Million in Suspicious Activity Linked to Federal Student Aid Fraud",
+    "published_at": "2026-10-19T12:00:00Z",
+    "url": "https://www.fincen.gov/news/news-releases/treasury-press-release-us-treasury-identifies-270-million-suspicious-activity",
+    "summary": "The U.S. Department of the Treasury announced today that its Financial Crimes Enforcement Network (FinCEN) has identified approximately $270 million in suspicious financial activity potentially linked to fraud against federal student aid programs. FinCEN has referred these findings to federal investigators to pursue potential fraud schemes targeting federal student aid program…",
+    "smart_index": 78
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Supervisory modernisation after Silicon Valley Bank",
+    "published_at": "2026-10-19T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261019-supervisory-modernisation-after-silicon-valley-bank",
+    "summary": "Speech by Ms Michelle W Bowman, Vice Chair for Supervision of the Board of Governors of the Federal Reserve System, at the Bangkok Economic Festival, Reinventing Bretton Woods Committee, Bangkok, 14 October 2026.",
+    "smart_index": 79
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Competing rails for crossborder payments: banks, fintechs, and stablecoins",
+    "published_at": "2026-10-19T00:00:00Z",
+    "url": "https://www.bis.org/publications/working-paper-1385-competing-rails-crossborder-payments-banks-fintechs-and-stablecoins",
+    "summary": "Cross-border payments remain slow and expensive despite significant improvements in digital financial infrastructure over the past several decades.",
+    "smart_index": 80
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Ensuring resilience in the face of uncertainty",
+    "published_at": "2026-10-19T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261016-ensuring-resilience-face-uncertainty",
+    "summary": "Keynote speech by Mr Frank Elderson, Member of the Executive Board of the European Central Bank and Vice-Chair of the Supervisory Board of the European Central Bank, at the ECB-Bank of England Conference on supervising climate risk in a non-linear world, Frankfurt am Main, 14 October 2026.",
+    "smart_index": 81
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Building trusted foundations for digital finance",
+    "published_at": "2026-10-19T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261019-building-trusted-foundations-digital-finance",
+    "summary": "Keynote address by Mr Chia Der Jiun, Managing Director of the Monetary Authority of Singapore, at the INSEAD Digital Finance and Agentic AI Summit, Singapore, 9 October 2026.",
+    "smart_index": 82
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Financial resilience in an age of repeated shocks",
+    "published_at": "2026-10-19T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261019-financial-resilience-age-repeated-shocks",
+    "summary": "Speech by Mr Andrew Bailey, Governor of the Bank of England, at the Istanbul Economic Forum, organised by the Central Bank of the Republic of Türkiye, Istanbul, 8 October 2026.",
+    "smart_index": 83
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Financial literacy towards an inclusive economy",
+    "published_at": "2026-10-19T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261016-financial-literacy-towards-inclusive-economy",
+    "summary": "Keynote speech by Dr P Nandalal Weerasinghe, Governor of the Central Bank of Sri Lanka, at the Fin Lit Expo, Colombo, 8 October 2026.",
+    "smart_index": 84
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "The AI opportunity for Europe",
+    "published_at": "2026-10-19T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261019-ai-opportunity-europe",
+    "summary": "Dinner remarks by Philip R Lane, Member of the Executive Board of the European Central Bank, at the International AI Summit, Dublin, 13 October 2026.",
+    "smart_index": 85
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Partnerships for prosperity - unlocking regional potential",
+    "published_at": "2026-10-19T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261016-partnerships-prosperity-unlocking-regional-potential",
+    "summary": "Speech by Dr P Nandalal Weerasinghe, Governor of the Central Bank of Sri Lanka, at the 49th Annual General Meeting of the Association of Development Financing Institutions in Asia and the Pacific (ADFIAP), Colombo, 23 September 2026.",
+    "smart_index": 86
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Geoeconomic pressure",
+    "published_at": "2026-10-19T00:00:00Z",
+    "url": "https://www.bis.org/publications/working-paper-1386-geoeconomic-pressure",
+    "summary": "The increasing use of geoeconomic pressure is reshaping the global economy.",
+    "smart_index": 87
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Inflation after the Iran war",
+    "published_at": "2026-10-19T00:00:00Z",
+    "url": "https://www.bis.org/publications/working-paper-1384-inflation-after-iran-war",
+    "summary": "An unexpected increase in energy costs raises inflation directly through flexibly-set prices. Whether that shock amplifies to a larger and persistent rise in inflation depends on its transmission through the economy.",
+    "smart_index": 88
+  },
+  {
+    "category": "Compliance Watch",
+    "source": "ABA",
+    "title": "Credit Cards",
+    "published_at": "2026-10-19T00:00:00Z",
+    "url": "https://www.aba.com/banking-topics/payments/credit-cards",
+    "summary": "New credit card laws have fundamentally changed the industry.",
+    "smart_index": 89
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Agency Information Collection Activities: Information Collection Extension; Submission for OMB Review; Regulatory Capital Reporting for Institutions Subject to the Advanced Capital Adequacy Framework (FFIEC 101)",
+    "published_at": "2026-10-16T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21185/agency-information-collection-activities-information-collection-extension-submission-for-omb-review",
+    "summary": "In accordance with the requirements of the Paperwork Reduction Act of 1995 (PRA), the OCC, the Board, and the FDIC (the agencies) may not conduct or sponsor, and the respondent is not required to respond to, an information collection unless it displays a currently valid Office of Management and Budget (OMB) control number. On June 5, 2026, the Federal Financial Institutions Ex…",
+    "fr_tags": [
+      "agency:comptroller-of-the-currency",
+      "agency:federal-deposit-insurance-corporation",
+      "agency:federal-reserve-system",
+      "agency:treasury-department",
+      "type:notice"
+    ],
+    "fedreg_document_number": "2026-21185",
+    "smart_index": 90
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB methodology review",
+    "published_at": "2026-10-16T00:00:00Z",
+    "url": "https://www.bis.org/media-releases/20261016-basel-committee-finalises-measures-address-window-dressing-g-sib-framework-and-consults-g-sib",
+    "summary": "The Basel Committee on Banking Supervision today published final amendments to address window dressing in the G-SIB framework and a consultation on the G-SIB methodology review.",
+    "smart_index": 91
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Offshore forwards and exchange rate transmission in emerging markets",
+    "published_at": "2026-10-16T00:00:00Z",
+    "url": "https://www.bis.org/publications/working-paper-1383-offshore-forwards-and-exchange-rate-transmission-emerging-markets",
+    "summary": "We study how offshore non-deliverable forward (NDF) markets transmit exchange-rate pressures to domestic currency markets. Using unique transaction-level data on the universe of centrally cleared NDFs for ten emerging-market currencies over 2013–2025, we show that offshore NDF order flow moves both offshore forward and domestic spot exchange rates and widens the offshore–onsho…",
+    "smart_index": 92
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Self-Regulatory Organizations; CME Securities Clearing Inc.; Order Approving Proposed Rule Change To Amend Rule 410, Rule 101, the Capped Liquidity Facility Procedure, and the Liquidity Risk Management Policy",
+    "published_at": "2026-10-16T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/16/2026-21136/self-regulatory-organizations-cme-securities-clearing-inc-order-approving-proposed-rule-change-to",
+    "summary": "",
+    "fr_tags": [
+      "agency:securities-and-exchange-commission",
+      "type:notice"
+    ],
+    "fedreg_document_number": "2026-21136",
+    "smart_index": 93
+  },
+  {
+    "category": "OFAC",
+    "source": "FinCEN",
+    "title": "Operation Economic Outcast Targets Iranian Regime’s Abuse of Religious Charity Networks",
+    "published_at": "2026-10-15T12:00:00Z",
+    "url": "https://www.fincen.gov/news/news-releases/operation-economic-outcast-targets-iranian-regimes-abuse-religious-charity",
+    "summary": "Today, as part of Operation Economic Outcast, the U.S. Department of the Treasury’s Financial Crimes Enforcement Network (FinCEN) issued an Alert asking financial institutions to report potential Iranian regime abuse of religious charity networks, including diversion of religious tithes, or khums.Resources",
+    "smart_index": 94
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Chokepoint disruptions and their macroeconomic consequences",
+    "published_at": "2026-10-15T00:00:00Z",
+    "url": "https://www.bis.org/publications/bulletin-138-chokepoint-disruptions-and-their-macroeconomic-consequences",
+    "summary": "Rising geopolitical tensions, including trade restrictions and conflicts, are increasingly disrupting global supply chains, posing significant risks at critical chokepoints. Strong substitution effects and the use of inventories have helped to mitigate adverse output effects of chokepoint disruptions, but they often come at the cost of higher input prices. An effective policy…",
+    "smart_index": 95
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+    "published_at": "2026-10-15T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/15/2026-21096/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
+    "summary": "This rule establishes, amends, suspends, or removes Standard Instrument Approach Procedures (SIAPS) and associated Takeoff Minimums and Obstacle Departure procedures (ODPs) for operations at certain airports. These regulatory actions are needed because of the adoption of new or revised criteria, or because of changes occurring in the National Airspace System, such as the commi…",
+    "fr_tags": [
+      "agency:federal-aviation-administration",
+      "agency:transportation-department",
+      "type:rule"
+    ],
+    "fedreg_document_number": "2026-21096",
+    "smart_index": 96
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Standard Instrument Approach Procedures, and Takeoff Minimums and Obstacle Departure Procedures; Miscellaneous Amendments",
+    "published_at": "2026-10-15T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/15/2026-21095/standard-instrument-approach-procedures-and-takeoff-minimums-and-obstacle-departure-procedures",
+    "summary": "This rule amends, suspends, or removes Standard Instrument Approach Procedures (SIAPs) and associated Takeoff Minimums and Obstacle Departure Procedures for operations at certain airports. These regulatory actions are needed because of the adoption of new or revised criteria, or because of changes occurring in the National Airspace System, such as the commissioning of new navi…",
+    "fr_tags": [
+      "agency:federal-aviation-administration",
+      "agency:transportation-department",
+      "type:rule"
+    ],
+    "fedreg_document_number": "2026-21095",
+    "smart_index": 97
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Global standard-setting bodies publish final report on guidance for FMIs on general business risks and general business losses",
+    "published_at": "2026-10-14T00:00:00Z",
+    "url": "https://www.bis.org/media-releases/20261014-global-standard-setting-bodies-publish-final-report-guidance-fmis-general-business-risks-and",
+    "summary": "The Bank for International Settlements’ Committee on Payments and Market Infrastructures (CPMI) and the International Organization of Securities Commissions (IOSCO) today published a final report on financial market infrastructures’ (FMIs) management of general business risks and general business losses.",
+    "smart_index": 98
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Money and the architecture of trust",
+    "published_at": "2026-10-14T00:00:00Z",
+    "url": "https://www.bis.org/publications/paper-175-money-and-architecture-trust",
+    "summary": "Money is one of the most consequential social institutions humanity has built. Starting from the most elementary monetary act, a payment, this paper provides an account of how money works, grounded in the tradition of credit theories of money.",
+    "smart_index": 99
+  },
+  {
+    "category": "Banking",
+    "source": "OCC",
+    "title": "OCC Releases Report on Large Banksâ Debanking Activities",
+    "published_at": "2026-10-14T00:00:00Z",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-90.html",
+    "summary": "",
+    "smart_index": 100
+  },
+  {
+    "category": "Banking",
+    "source": "OCC",
+    "title": "Comptroller Gould Discusses Findings of Debanking Report",
+    "published_at": "2026-10-14T00:00:00Z",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-91.html",
+    "summary": "",
+    "smart_index": 101
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "From the periphery to the core: financial health and central banks’ mandates",
+    "published_at": "2026-10-14T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261013-periphery-core-financial-health-and-central-banks-mandates",
+    "summary": "Speech by Mr Fernando Restoy, Chair, Financial Stability Institute, at the 18th Annual G-24/AFI Policymakers’ Roundtable, Bangkok, 13 October 2026.",
+    "smart_index": 102
+  },
+  {
+    "category": "Compliance Watch",
+    "source": "ABA",
+    "title": "Debit Cards",
+    "published_at": "2026-10-14T00:00:00Z",
+    "url": "https://www.aba.com/banking-topics/payments/debit-cards",
+    "summary": "Debit cards are a preferred payment method for consumers, and are now synonymous with banking.",
+    "smart_index": 103
+  },
+  {
+    "category": "Payments",
+    "source": "NACHA",
+    "title": "Thinking of Nominating Someone for Nacha’s 15 Under 40 Award? ‘Just Do It’",
+    "published_at": "2026-10-14T00:00:00Z",
+    "url": "https://www.nacha.org/news/thinking-nominating-someone-nachas-15-under-40-award-just-do-it",
+    "summary": "",
+    "smart_index": 104
+  },
+  {
+    "category": "OFAC",
+    "source": "FinCEN",
+    "title": "FinCEN Assesses $1.2 Billion Penalty against Bank of America",
+    "published_at": "2026-10-13T12:00:00Z",
+    "url": "https://www.fincen.gov/news/news-releases/fincen-assesses-12-billion-penalty-against-bank-america",
+    "summary": "Today, the U.S. Department of the Treasury’s Financial Crimes Enforcement Network (FinCEN) announced that it has assessed a $1.2 billion penalty against Bank of America, N.A. (Bank of America) for its failure to mitigate and report priority national security risks, including Chinese money laundering networks and illicit finance along the southwest border. Concurrently, the Off…",
+    "smart_index": 105
+  },
+  {
+    "category": "OFAC",
+    "source": "FinCEN",
+    "title": "In the Matter of Bank of America, N.A.",
+    "published_at": "2026-10-13T12:00:00Z",
+    "url": "https://www.fincen.gov/news/enforcement-actions/matter-bank-america-na",
+    "summary": "",
+    "smart_index": 106
+  },
+  {
+    "category": "Banking",
+    "source": "OCC",
+    "title": "OCC Imposes $750 Million Assessment Against Bank of America for Deficient BSA/AML Compliance",
+    "published_at": "2026-10-13T00:00:00Z",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-89.html",
+    "summary": "",
+    "smart_index": 107
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Are stablecoins and bank deposits substitutes?",
+    "published_at": "2026-10-13T00:00:00Z",
+    "url": "https://www.bis.org/publications/working-paper-1382-are-stablecoins-and-bank-deposits-substitutes",
+    "summary": "We test whether stablecoins and bank deposits act as substitutes by estimating the semi-elasticity of stablecoin market capitalization with respect to deposit rate changes. Using local projections fit to weekly U.S. data from January 2019 to June 2025, we find that deposit rate increases predict slower stablecoin growth. To address endogeneity, we exploit a nonlinearity in dep…",
+    "smart_index": 108
+  },
+  {
+    "category": "Payments",
+    "source": "NACHA",
+    "title": "Check Your Vendors’ Quantum-Safe Readiness with New Tool from Nacha’s Payments Innovation Alliance",
+    "published_at": "2026-10-13T00:00:00Z",
+    "url": "https://www.nacha.org/news/check-your-vendors-quantum-safe-readiness-new-tool-nachas-payments-innovation-alliance",
+    "summary": "",
+    "smart_index": 109
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Basel Committee finds Australia, Japan, Korea, Switzerland compliant, and Canada, United Kingdom largely compliant with its leverage ratio framework",
+    "published_at": "2026-10-13T00:00:00Z",
+    "url": "https://www.bis.org/media-releases/20261013-basel-committee-finds-australia-japan-korea-switzerland-compliant-and-canada-united-kingdom",
+    "summary": "The Basel Committee has published assessment reports on the implementation of its leverage ratio framework (LEV) in Australia, Canada, Japan, Korea, Switzerland and the United Kingdom. Australia, Japan, Korea and Switzerland are assessed as compliant; Canada and the United Kingdom are assessed as largely compliant. This publication concludes the first round of multi-jurisdicti…",
+    "smart_index": 110
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Transformative AI and demand bottlenecks",
+    "published_at": "2026-10-12T00:00:00Z",
+    "url": "https://www.bis.org/publications/working-paper-1381-transformative-ai-and-demand-bottlenecks",
+    "summary": "Transformative AI promises to accelerate growth through productivity enhancement and automation. Yet automation on such a scale would raise the share of investment in output, potentially starving AI innovation of returns from a shrinking consumer market.",
+    "smart_index": 111
+  },
+  {
+    "category": "Banking",
+    "source": "FRB",
+    "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
+    "published_at": "2026-10-09T14:00:00Z",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
+    "summary": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
+    "smart_index": 112
+  },
+  {
+    "category": "Payments",
+    "source": "FRB Payments",
+    "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
+    "published_at": "2026-10-09T14:00:00Z",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm",
+    "summary": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
+    "smart_index": 113
+  },
+  {
+    "category": "Banking",
+    "source": "OCC",
+    "title": "OCC Allows National Banks and Federal Savings Associations in Alabama, Florida, and Mississippi Affected by Hurricane Isaias to Close",
+    "published_at": "2026-10-08T00:00:00Z",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-88.html",
+    "summary": "",
+    "smart_index": 114
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Artificial intelligence and climate change: balancing innovation and sustainability",
+    "published_at": "2026-10-08T00:00:00Z",
+    "url": "https://www.bis.org/publications/paper-174-artificial-intelligence-and-climate-change-balancing-innovation-and-sustainability",
+    "summary": "Artificial intelligence (AI) is becoming an increasingly important factor in the climate transition. AI can improve energy efficiency, optimise resource use, accelerate climate innovation and strengthen climate forecasting, adaptation and risk management. At the same time, the development and deployment of AI require substantial computational resources, increasing electricity…",
+    "smart_index": 115
+  },
+  {
+    "category": "Payments",
+    "source": "NACHA",
+    "title": "nsKnox Becomes a Nacha Preferred Partner for Account Validation, Risk and Fraud Prevention, and ISO 20022",
+    "published_at": "2026-10-08T00:00:00Z",
+    "url": "https://www.nacha.org/news/nsknox-becomes-nacha-preferred-partner-account-validation-risk-and-fraud-prevention-and-iso",
+    "summary": "",
+    "smart_index": 116
+  },
+  {
+    "category": "Compliance Watch",
+    "source": "TBA",
+    "title": "Fed Governor Bowman announces a restructure of the Fed’s supervisory function",
+    "published_at": "2026-10-07T19:07:52Z",
+    "url": "https://www.texasbankers.com/fed-governor-bowman-announces-a-restructure-of-the-feds-supervisory-function/",
+    "summary": "At the 2026 Community Banking Research Conference at the Federal Reserve Bank of St. Louis, Fed Vice Chair of Supervision Michelle Bowman announced that the Federal Reserve is restructuring its supervisory function to strengthen accountability and decision-making and maintain a clear focus on bank safety and soundness. In her remarks, Vice Chair Bowman noted that […] The post…",
+    "smart_index": 117
+  },
+  {
+    "category": "Fintech Watch",
+    "source": "Finastra",
+    "title": "BDO Unibank powers smarter, next-generation payments with Finastra",
+    "published_at": "2026-10-07T12:00:00Z",
+    "url": "https://www.finastra.com/press-media/bdo-unibank-powers-smarter-next-generation-payments-finastra",
+    "summary": "",
+    "smart_index": 118
+  },
+  {
+    "category": "Banking",
+    "source": "OCC",
+    "title": "Comptroller Gould Announces New Efforts to Combat Financial Fraud in Minnesota",
+    "published_at": "2026-10-07T00:00:00Z",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-86.html",
+    "summary": "",
+    "smart_index": 119
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Receipt of Petitions for Renewal of Temporary Exemptions From Shoulder Belt Requirement for Side-Facing Seats on Motorcoaches",
+    "published_at": "2026-10-07T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/07/2026-20496/receipt-of-petitions-for-renewal-of-temporary-exemptions-from-shoulder-belt-requirement-for",
+    "summary": "NHTSA has received identical petitions from 13 final-stage manufacturers of \"entertainer-type motorcoaches,\" seeking renewal of temporary exemptions from a shoulder belt requirement of Federal Motor Vehicle Safety Standard (FMVSS) No. 208, \"Occupant crash protection,\" for side-facing seats on motorcoaches. The petitioners seek to renew their exemptions that allow them to insta…",
+    "fr_tags": [
+      "agency:national-highway-traffic-safety-administration",
+      "agency:transportation-department",
+      "type:notice"
+    ],
+    "fedreg_document_number": "2026-20496",
+    "smart_index": 120
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Privacy Act of 1974; Implementation",
+    "published_at": "2026-10-07T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/07/2026-20532/privacy-act-of-1974-implementation",
+    "summary": "In the Notice section of today's Federal Register, the Office of the Pardon Attorney (PARDON), a component within the United States Department of Justice (DOJ or Department), has published a notice of a new system of records, Firearms Rights Restoration Electronic Records Database (FRRERD), JUSTICE/OPA-002. In this notice of proposed rulemaking, PARDON proposes to exempt this…",
+    "fr_tags": [
+      "agency:justice-department",
+      "type:proposed-rule"
+    ],
+    "fedreg_document_number": "2026-20532",
+    "smart_index": 121
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Requirements for Certain Transactions Involving Convertible Virtual Currency or Digital Assets; Withdrawal",
+    "published_at": "2026-10-06T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/06/2026-20430/requirements-for-certain-transactions-involving-convertible-virtual-currency-or-digital-assets",
+    "summary": "FinCEN is withdrawing a notice of proposed rulemaking (NPRM) that proposed requiring banks and money service businesses (MSBs) to submit reports, keep records, and verify the identity of customers in relation to transactions involving convertible virtual currency (CVC) or digital assets with legal tender status (LTDA) held in unhosted wallets or in wallets hosted in a jurisdic…",
+    "fr_tags": [
+      "agency:financial-crimes-enforcement-network",
+      "agency:treasury-department",
+      "type:proposed-rule"
+    ],
+    "fedreg_document_number": "2026-20430",
+    "smart_index": 122
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Chasing El Dorado: gold under shifting geopolitical and financial conditions",
+    "published_at": "2026-10-06T00:00:00Z",
+    "url": "https://www.bis.org/publications/working-paper-1380-chasing-el-dorado-gold-under-shifting-geopolitical-and-financial-condition",
+    "summary": "This paper analyses the state-dependent effects of geopolitical risks on gold prices (i.e. the safe-haven role of gold), conditional on financial conditions. Geopolitical risks are often associated with tighter financial conditions. However, recent data reveal a decoupling between such shocks and more restrictive financial conditions, raising the question of how gold returns a…",
+    "smart_index": 123
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Proposal of Special Measure Regarding Convertible Virtual Currency Mixing, as a Class of Transactions of Primary Money Laundering Concern; Withdrawal",
+    "published_at": "2026-10-06T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/06/2026-20429/proposal-of-special-measure-regarding-convertible-virtual-currency-mixing-as-a-class-of-transactions",
+    "summary": "FinCEN is withdrawing its finding and proposed rulemaking, pursuant to section 311 of the USA PATRIOT Act, that international Convertible Virtual Currency (CVC) mixing is a class of transactions of primary money laundering concern and that a special measure requiring enhanced recordkeeping and reporting requirements should be imposed regarding this class of transactions.",
+    "fr_tags": [
+      "agency:financial-crimes-enforcement-network",
+      "agency:treasury-department",
+      "type:proposed-rule"
+    ],
+    "fedreg_document_number": "2026-20429",
+    "smart_index": 124
+  },
+  {
+    "category": "Payments",
+    "source": "FRB Payments",
+    "title": "Federal Reserve Board announces approval of application by Isabella Bank Corporation",
+    "published_at": "2026-10-05T20:30:00Z",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261005a.htm",
+    "summary": "Federal Reserve Board announces approval of application by Isabella Bank Corporation",
+    "smart_index": 125
+  },
+  {
+    "category": "Banking",
+    "source": "FRB",
+    "title": "Federal Reserve Board announces approval of application by Isabella Bank Corporation",
+    "published_at": "2026-10-05T20:30:00Z",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261005a.htm",
+    "summary": "Federal Reserve Board announces approval of application by Isabella Bank Corporation",
+    "smart_index": 126
+  },
+  {
+    "category": "OFAC",
+    "source": "FinCEN",
+    "title": "FinCEN Announces Withdrawals of Proposed Digital Asset Related Rules",
+    "published_at": "2026-10-05T12:00:00Z",
+    "url": "https://www.fincen.gov/news/news-releases/fincen-announces-withdrawals-proposed-digital-asset-related-rules",
+    "summary": "The Financial Crimes Enforcement Network (FinCEN) is withdrawing the following proposed rules that would have imposed certain regulatory requirements on financial institutions related to certain digital assets, specifically convertible virtual currencies:",
+    "smart_index": 127
+  },
+  {
+    "category": "Payments",
+    "source": "NACHA",
+    "title": "It’s Time to Fulfill a New Rules Requirement",
+    "published_at": "2026-10-05T00:00:00Z",
+    "url": "https://www.nacha.org/news/its-time-fulfill-new-rules-requirement",
+    "summary": "",
+    "smart_index": 128
+  },
+  {
+    "category": "Payments",
+    "source": "NACHA",
+    "title": "Nacha Enhances the Website User Experience",
+    "published_at": "2026-10-05T00:00:00Z",
+    "url": "https://www.nacha.org/news/nacha-enhances-website-user-experience",
+    "summary": "",
+    "smart_index": 129
+  },
+  {
+    "category": "Banking",
+    "source": "OCC",
+    "title": "OCC Hails 2026 Update to U.S. National Strategy for Financial Literacy",
+    "published_at": "2026-10-05T00:00:00Z",
+    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-85.html",
+    "summary": "",
+    "smart_index": 130
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "Basel III applicable in almost all member jurisdictions by 2027",
+    "published_at": "2026-10-05T00:00:00Z",
+    "url": "https://www.bis.org/media-releases/20261005-basel-iii-applicable-almost-all-member-jurisdictions-2027",
+    "summary": "Three quarters of the Basel Committee’s 27 member jurisdictions have now published regulations implementing the full set of Basel III standards. Almost all member jurisdictions have publicly announced that banks must apply Basel III by April 2027 or earlier. The Committee will continue to closely monitor and assess the full and consistent implementation of Basel III standards.",
+    "smart_index": 131
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "The role of central banks in managing financial crises in times of rapid change",
+    "published_at": "2026-10-05T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261005-role-central-banks-managing-financial-crises-times-rapid-change",
+    "summary": "Speech by Mr Pablo Hernández de Cos, General Manager of the BIS, at the SUERF Annual Lecture, Vienna, Republic of Austria, 5 October 2026.",
+    "smart_index": 132
+  },
+  {
+    "category": "International Banking",
+    "source": "BIS",
+    "title": "BIS’s Hernández de Cos on AI, non-bank risk and tokenisation",
+    "published_at": "2026-10-05T00:00:00Z",
+    "url": "https://www.bis.org/speeches/20261005-biss-hernandez-de-cos-ai-non-bank-risk-and-tokenisation",
+    "summary": "General manager talks to Central Banking about how the BIS is navigating a complex global environment.",
+    "smart_index": 133
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Proposal of Special Measure Prohibiting the Transmittal of Funds Regarding Transactions Involving the A7 Network's Sub-Agents",
+    "published_at": "2026-10-05T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/05/2026-20371/proposal-of-special-measure-prohibiting-the-transmittal-of-funds-regarding-transactions-involving",
+    "summary": "FinCEN is issuing a finding and notice of proposed rulemaking, pursuant to section 9714(a) of the Combating Russian Money Laundering Act (Public Law 116-283), as amended by section 6106(b) of the National Defense Authorization Act for Fiscal Year 2022 (Public Law 117-81), finding transactions involving any company operating outside of the United States that is controlled by th…",
+    "fr_tags": [
+      "agency:financial-crimes-enforcement-network",
+      "agency:treasury-department",
+      "type:proposed-rule"
+    ],
+    "fedreg_document_number": "2026-20371",
+    "smart_index": 134
+  },
+  {
+    "category": "Banking",
+    "source": "FRB",
+    "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
+    "published_at": "2026-10-02T20:45:00Z",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
+    "summary": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
+    "smart_index": 135
+  },
+  {
+    "category": "Payments",
+    "source": "FRB Payments",
+    "title": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
+    "published_at": "2026-10-02T20:45:00Z",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261002a.htm",
+    "summary": "Federal Reserve Board announces approval of application by Fleur Capital Corporation",
+    "smart_index": 136
+  },
+  {
+    "category": "Banking",
+    "source": "FRB",
+    "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
+    "published_at": "2026-10-02T20:00:00Z",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
+    "summary": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
+    "smart_index": 137
+  },
+  {
+    "category": "Payments",
+    "source": "FRB Payments",
+    "title": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
+    "published_at": "2026-10-02T20:00:00Z",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261002a.htm",
+    "summary": "Federal Reserve Board announces it will extend, until November 4, the comment period on its proposal to modernize Regulation O",
+    "smart_index": 138
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Modifications to the Capital Plan Rule and Stress Capital Buffer Requirement",
+    "published_at": "2026-10-02T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/02/2026-20246/modifications-to-the-capital-plan-rule-and-stress-capital-buffer-requirement",
+    "summary": "The Board is adopting a final rule to amend the calculation of the Board's stress capital buffer requirement applicable to certain large bank holding companies, savings and loan holding companies, U.S. intermediate holding companies of foreign banking organizations, and nonbank financial companies supervised by the Board to reduce the volatility of the stress capital buffer re…",
+    "fr_tags": [
+      "agency:federal-reserve-system",
+      "type:rule"
+    ],
+    "fedreg_document_number": "2026-20246",
+    "smart_index": 139
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Enhanced Transparency and Public Accountability of the Supervisory Stress Test Models and Scenarios; Modifications to the Capital Planning and Stress Capital Buffer Requirement Rule, Enhanced Prudential Standards Rule,…",
+    "published_at": "2026-10-02T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/02/2026-20247/enhanced-transparency-and-public-accountability-of-the-supervisory-stress-test-models-and-scenarios",
+    "summary": "The Board of Governors of the Federal Reserve System (Board) has adopted final amendments to Regulations Y, LL, and YY to enhance the transparency and public accountability of the Board's stress testing framework. The Board is also finalizing amendments to the Policy Statement on the Scenario Design Framework for Stress Testing and the Stress Testing Policy Statement. The Boar…",
+    "fr_tags": [
+      "agency:federal-reserve-system",
+      "type:rule"
+    ],
+    "fedreg_document_number": "2026-20247",
+    "smart_index": 140
+  },
+  {
+    "category": "Federal Register",
+    "source": "Federal Register",
+    "title": "Self-Regulatory Organizations; The Depository Trust Company; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Amend the Clearing Agency Risk Management Framework",
+    "published_at": "2026-10-02T00:00:00Z",
+    "url": "https://www.federalregister.gov/documents/2026/10/02/2026-20230/self-regulatory-organizations-the-depository-trust-company-notice-of-filing-and-immediate",
+    "summary": "",
+    "fr_tags": [
+      "agency:securities-and-exchange-commission",
+      "type:notice"
+    ],
+    "fedreg_document_number": "2026-20230",
+    "smart_index": 141
+  },
+  {
+    "category": "OFAC",
+    "source": "FinCEN",
+    "title": "Operation Economic Outcast Takes Unprecedented Action Against Sanctions Evasion Network Used by Iran",
+    "published_at": "2026-10-01T12:00:00Z",
+    "url": "https://www.fincen.gov/news/news-releases/operation-economic-outcast-takes-unprecedented-action-against-sanctions-evasion",
+    "summary": "Today, as part of Operation Economic Outcast, the U.S. Department of the Treasury took unprecedented action against the A7 Network, a shadow banking network with ties to Russia used by the Iranian regime to evade sanctions. Treasury’s Financial Crimes Enforcement Network (FinCEN) proposed a rule that would prohibit transmittals of funds regarding transactions involving the A7…",
+    "smart_index": 142
+  },
+  {
     "category": "Payments",
     "source": "NACHA",
     "title": "Nacha’s Payments Innovation Alliance Unveils New and Updated Resources for Cybersecurity Awareness Month",
     "published_at": "2026-10-01T00:00:00Z",
     "url": "https://www.nacha.org/news/nachas-payments-innovation-alliance-unveils-new-and-updated-resources-cybersecurity-awareness",
     "summary": "",
-    "smart_index": 1
+    "smart_index": 143
   },
   {
     "category": "International Banking",
@@ -15,16 +1409,7 @@
     "published_at": "2026-10-01T00:00:00Z",
     "url": "https://www.bis.org/media-releases/20261001-basel-committee-meets-advance-supervisory-and-regulatory-initiatives-and-discuss-risks-and",
     "summary": "Exchanges experiences and views on developments in artificial intelligence for the global banking system and supervisors, modernisation efforts and implications for the Committee’s future work programme...",
-    "smart_index": 2
-  },
-  {
-    "category": "Fintech Watch",
-    "source": "Fiserv",
-    "title": "Fiserv Digital Asset Platform Goes Live with Financial Institution Clients, Advancing Stablecoin-Powered Banking and Payments",
-    "published_at": "2026-10-01T00:00:00Z",
-    "url": "https://investors.fiserv.com/news-releases/news-release-details/fiserv-digital-asset-platform-goes-live-financial-institution",
-    "summary": "",
-    "smart_index": 3
+    "smart_index": 144
   },
   {
     "category": "International Banking",
@@ -33,7 +1418,7 @@
     "published_at": "2026-10-01T00:00:00Z",
     "url": "https://www.bis.org/publications/bulletin-137-circular-relationships-among-ai-firms",
     "summary": "Between 2021 and 2025, 28.7% of artificial intelligence (AI) firms’ investment deals (by deal value) involved a target company that was also an AI firm, while 55.2% of incoming investments in AI firms came from other AI firms.",
-    "smart_index": 4
+    "smart_index": 145
   },
   {
     "category": "Payments",
@@ -42,7 +1427,7 @@
     "published_at": "2026-10-01T00:00:00Z",
     "url": "https://www.nacha.org/news/you-cannot-stop-learning-making-payments-2027-must-attend",
     "summary": "",
-    "smart_index": 5
+    "smart_index": 146
   },
   {
     "category": "International Banking",
@@ -51,7 +1436,7 @@
     "published_at": "2026-10-01T00:00:00Z",
     "url": "https://www.bis.org/media-releases/20261001-international-supervisory-community-meets-discuss-future-global-bank-supervision-and-regulation",
     "summary": "Almost 300 central bankers and banking supervisors attended the International Conference of Banking Supervisors (ICBS) to discuss the future of supervision and the digitalisation of finance...",
-    "smart_index": 6
+    "smart_index": 147
   },
   {
     "category": "Banking",
@@ -60,1378 +1445,24 @@
     "published_at": "2026-09-30T21:01:19Z",
     "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/42d4814",
     "summary": "PRESS RELEASE | SEPTEMBER 30, 2026 FDIC Announces Conclusion of Independent Monitorship WASHINGTON — The Federal Deposit Insurance Corporation (FDIC) today announced the conclusion of the work of Independent Monitor Carrie H. Cohen of Morrison & Foerster LLP, who was retained by the FDIC Board of Directors to independently monitor and audit the agency’s implementation of workp…",
-    "smart_index": 7
-  },
-  {
-    "category": "Banking",
-    "source": "FRB",
-    "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
-    "published_at": "2026-09-30T13:00:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
-    "summary": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
-    "smart_index": 8
-  },
-  {
-    "category": "Payments",
-    "source": "FRB Payments",
-    "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
-    "published_at": "2026-09-30T13:00:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
-    "summary": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
-    "smart_index": 9
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "FDIC Announces Conclusion of Independent Monitorship",
-    "published_at": "2026-09-30T00:00:00Z",
-    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-announces-conclusion-independent-monitorship",
-    "summary": "The Federal Deposit Insurance Corporation (FDIC) today announced the conclusion of the work of Independent Monitor.",
-    "smart_index": 10
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Core Principles for Effective Deposit Insurance Systems – Executive Summary",
-    "published_at": "2026-09-30T00:00:00Z",
-    "url": "https://www.bis.org/publications/core-principles-effective-deposit-insurance-systems-executive-summary",
-    "summary": "The Core Principles for Effective Deposit Insurance Systems (core principles) of the International Association of Deposit Insurers are the international standard for the design, implementation and assessment of deposit insurance systems. They provide a benchmark for jurisdictions to evaluate and enhance their deposit insurance frameworks, with the dual objectives of safeguardi…",
-    "smart_index": 11
-  },
-  {
-    "category": "Payments",
-    "source": "NACHA",
-    "title": "Bringing ACH Processing In-House: Managing Risk, Cost, and Compliance",
-    "published_at": "2026-09-30T00:00:00Z",
-    "url": "https://www.nacha.org/news/bringing-ach-processing-house-managing-risk-cost-and-compliance",
-    "summary": "",
-    "smart_index": 12
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Digital innovation - hindrance or booster for banks’ business models?",
-    "published_at": "2026-09-30T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260930-digital-innovation-hindrance-or-booster-banks-business-models",
-    "summary": "Keynote speech by Prof Claudia Buch, Chair of the Supervisory Board of the European Central Bank, at the, annual Foreign Bankers’ Association of the Netherlands conference, Amsterdam, 22 September 2026.",
-    "smart_index": 13
-  },
-  {
-    "category": "Banking",
-    "source": "OCC",
-    "title": "OCC Reports Second Quarter 2026 Bank Trading Revenue",
-    "published_at": "2026-09-30T00:00:00Z",
-    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-83.html",
-    "summary": "",
-    "smart_index": 14
-  },
-  {
-    "category": "Federal Register",
-    "source": "Federal Register",
-    "title": "Iranian Transactions and Sanctions Regulations",
-    "published_at": "2026-09-30T00:00:00Z",
-    "url": "https://www.federalregister.gov/documents/2026/09/30/2026-19978/iranian-transactions-and-sanctions-regulations",
-    "summary": "The Department of the Treasury's Office of Foreign Assets Control (OFAC) is adopting a final rule amending the Iranian Transactions and Sanctions Regulations to implement certain provisions of a January 10, 2020 Iran-related Executive order. This amendment also revises an existing definition and an existing exemption, and incorporates two exemptions from the January 10, 2020 I…",
-    "fr_tags": [
-      "agency:foreign-assets-control-office",
-      "agency:treasury-department",
-      "type:rule"
-    ],
-    "fedreg_document_number": "2026-19978",
-    "smart_index": 15
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Good practices of green finance in Southeast Asia",
-    "published_at": "2026-09-30T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260930-good-practices-green-finance-southeast-asia",
-    "summary": "Keynote speech by Mr Arthur Yuen, Acting Chief Executive of the Hong Kong Monetary Authority, at the Bank of China (Hong Kong) Green Forum 2026 and Sharing Workshop “Good practices of green finance in Southeast Asia”, Hong Kong, 7 September 2026.",
-    "smart_index": 16
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Statement - base rate of the National Bank of Kazakhstan",
-    "published_at": "2026-09-30T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260930-statement-base-rate-national-bank-kazakhstan",
-    "summary": "Statement by Mr Timur M Suleimenov, Governor of the National Bank of Kazakhstan, on the base rate of the National Bank of Kazakhstan, Astana, 24 July 2026.",
-    "smart_index": 17
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Keynote speech - Hong Kong Green Finance Association (HKGFA)-GBA Green Finance Alliance Annual Forum (GFA) Annual Forum",
-    "published_at": "2026-09-30T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260930-keynote-speech-hong-kong-green-finance-association-hkgfa-gba-green-finance-alliance-annual-forum-gfa-annual-forum",
-    "summary": "Keynote speech by Mr Arthur Yuen, Acting Chief Executive of the Hong Kong Monetary Authority, at the Hong Kong Green Finance Association (HKGFA)-GBA Green Finance Alliance Annual Forum (GFA) Annual Forum, Hong Kong, 7 September 2026.",
-    "smart_index": 18
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "The Indian economy in an ever more volatile and complex world",
-    "published_at": "2026-09-30T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260930-indian-economy-ever-more-volatile-and-complex-world",
-    "summary": "Special address by Dr Poonam Gupta, Deputy Governor of the Reserve Bank of India, at the 13th SBI (State Bank of India) Banking and Economics Conclave, Mumbai, 23 September 2026.",
-    "smart_index": 19
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Convening remarks - 11th Annual General Assembly Meeting of the Alliance for Financial Inclusion",
-    "published_at": "2026-09-30T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260930-convening-remarks-11th-annual-general-assembly-meeting-alliance-financial-inclusion",
-    "summary": "Convening remarks by Ms Soraya Hakuziyaremye, Governor of the National Bank of Rwanda, at the 11th Annual General Assembly Meeting of the Alliance for Financial Inclusion (AFI), Port Morseby, 2 September 2026.",
-    "smart_index": 20
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Speech - 11th Annual General Assembly Meeting of the Alliance for Financial Inclusion",
-    "published_at": "2026-09-30T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260930-speech-11th-annual-general-assembly-meeting-alliance-financial-inclusion",
-    "summary": "Speech by Ms Soraya Hakuziyaremye, Governor of the National Bank of Rwanda, at the 11th Annual General Assembly Meeting of the Alliance for Financial Inclusion (AFI), Port Morseby, 2 September 2026.",
-    "smart_index": 21
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-    "published_at": "2026-09-30T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260930-hearing-committee-economic-and-monetary-affairs-european-parliament",
-    "summary": "Speech by Ms Christine Lagarde, President of the European Central Bank, at the Hearing of the Committee on Economic and Monetary Affairs of the European Parliament, Brussels, 28 September 2026.",
-    "smart_index": 22
-  },
-  {
-    "category": "Federal Register",
-    "source": "Federal Register",
-    "title": "Cuba Sanctions Regulations",
-    "published_at": "2026-09-30T00:00:00Z",
-    "url": "https://www.federalregister.gov/documents/2026/09/30/2026-19977/cuba-sanctions-regulations",
-    "summary": "The Department of the Treasury's Office of Foreign Assets Control (OFAC) is adding regulations to implement a May 1, 2026 Cuba- related Executive order. OFAC intends to supplement these regulations with a more comprehensive set of regulations, which may include additional interpretive guidance and definitions, general licenses, and other regulatory provisions.",
-    "fr_tags": [
-      "agency:foreign-assets-control-office",
-      "agency:treasury-department",
-      "type:rule"
-    ],
-    "fedreg_document_number": "2026-19977",
-    "smart_index": 23
-  },
-  {
-    "category": "Federal Register",
-    "source": "Federal Register",
-    "title": "NRC Modernization: Rulemaking Procedure, Federal Advisory Committee Act Alignment, Access, and Security; Correction and Confirmation of Effective Date",
-    "published_at": "2026-09-30T00:00:00Z",
-    "url": "https://www.federalregister.gov/documents/2026/09/30/2026-19963/nrc-modernization-rulemaking-procedure-federal-advisory-committee-act-alignment-access-and-security",
-    "summary": "The U.S. Nuclear Regulatory Commission (NRC) is correcting a notice that was published in the Federal Register on August 11, 2026. The NRC published a direct final rule amending its regulations by streamlining procedural provisions related to information withholding and post-promulgation comment periods; aligning the NRC's regulations with Committee Management Secretariat Fede…",
-    "fr_tags": [
-      "agency:nuclear-regulatory-commission",
-      "type:rule"
-    ],
-    "fedreg_document_number": "2026-19963",
-    "smart_index": 24
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "Press Release: Agencies Publish Resolution Plan Feedback Letters for 15 Banking Organizations",
-    "published_at": "2026-09-29T20:02:30Z",
-    "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/42c31dd",
-    "summary": "PRESS RELEASE | SEPTEMBER 29, 2026 Agencies Publish Resolution Plan Feedback Letters for 15 Banking Organizations WASHINGTON— The Federal Deposit Insurance Corporation and the Federal Reserve Board today published feedback letters for resolution plans submitted in October 2025. The agencies did not identify any shortcomings or deficiencies in these resolution plan submissions.…",
-    "smart_index": 25
-  },
-  {
-    "category": "Payments",
-    "source": "FRB Payments",
-    "title": "Agencies publish resolution plan feedback letters for 15 banking organizations",
-    "published_at": "2026-09-29T20:00:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260929a.htm",
-    "summary": "Agencies publish resolution plan feedback letters for 15 banking organizations",
-    "smart_index": 26
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "High public debt, NBFIs and the risk of market dysfunction",
-    "published_at": "2026-09-29T00:00:00Z",
-    "url": "https://www.bis.org/publications/bulletin-136-high-public-debt-nbfis-and-risk-market-dysfunction",
-    "summary": "Near record-high government debt levels and the growing role of non-banks have reshaped government debt markets in recent years. High levels of government sector debt are expected to worsen future government debt market liquidity conditions in general, including by increasing the risk of market dysfunction. A large non-bank financial institution footprint heightens the risk of…",
-    "smart_index": 27
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "An update on AI and the economy",
-    "published_at": "2026-09-29T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260929-update-ai-and-economy",
-    "summary": "Opening keynote by Ms Lisa D Cook, Member of the Board of Governors of the Federal Reserve System, at the Oakland Tech Week, cohosted by the Kapor Center, Oakland, California, 28 September 2026.",
-    "smart_index": 28
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Opening remarks - 2026 Green Fintech Symposium",
-    "published_at": "2026-09-29T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260928-opening-remarks-2026-green-fintech-symposium",
-    "summary": "Opening remarks by Mr Eddie Yue, Chief Executive of the Hong Kong Monetary Authority, at the 2026 Green Fintech Symposium, Hong Kong, 11 September 2026.",
-    "smart_index": 29
-  },
-  {
-    "category": "Banking",
-    "source": "OCC",
-    "title": "Comptroller Issues Statement Explaining Vote Against Resolution Plan Feedback for American Express, Reasserts Need for Reforms to Resolution Planning",
-    "published_at": "2026-09-29T00:00:00Z",
-    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-82.html",
-    "summary": "",
-    "smart_index": 30
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "Agencies Publish Resolution Plan Feedback Letters for 15 Banking Organizations",
-    "published_at": "2026-09-29T00:00:00Z",
-    "url": "https://www.fdic.gov/news/press-releases/2026/agencies-publish-resolution-plan-feedback-letters-15-banking-organizations",
-    "summary": "The FDIC and FRB today published feedback letters for resolution plans submitted in October 2025.",
-    "smart_index": 31
-  },
-  {
-    "category": "Federal Register",
-    "source": "Federal Register",
-    "title": "Application Procedures for Board-Supervised Insured Depository Institutions Seeking Approval for a Subsidiary To Issue Payment Stablecoins",
-    "published_at": "2026-09-29T00:00:00Z",
-    "url": "https://www.federalregister.gov/documents/2026/09/29/2026-19899/application-procedures-for-board-supervised-insured-depository-institutions-seeking-approval-for-a",
-    "summary": "The Board of Governors of the Federal Reserve System (Board) proposes to issue regulations that would establish procedures to be followed by an insured State member bank that seeks to obtain Board approval for a subsidiary to issue payment stablecoins pursuant to the Guiding and Establishing National Innovation for U.S. Stablecoins Act (GENIUS Act).",
-    "fr_tags": [
-      "agency:federal-reserve-system",
-      "type:proposed-rule"
-    ],
-    "fedreg_document_number": "2026-19899",
-    "smart_index": 32
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Welcoming address - 30th anniversary of FAST",
-    "published_at": "2026-09-29T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260929-welcoming-address-30th-anniversary-fast",
-    "summary": "Welcoming address of Mr Abdul Rasheed Ghaffour, Governor of the Central Bank of Malaysia (Bank Negara Malaysia), delivered by Mr Marzunisham Omar, Deputy Governor, at the Industry Appreciation Dinner commemorating the 30th anniversary of FAST, Kuala Lumpur, 9 September 2026.",
-    "smart_index": 33
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Statement - 2026 Innovation Financial Forum",
-    "published_at": "2026-09-29T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260928-statement-2026-innovation-financial-forum",
-    "summary": "Statement by Ms Karina Karaivanova, Deputy Governor of the Bulgarian National Bank, at the 2026 Innovation Financial Forum, organised by the Bank of the Year Association, Sofia, 2 June 2026.",
-    "smart_index": 34
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Quantitative tightening - the next chapter",
-    "published_at": "2026-09-29T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260929-quantitative-tightening-next-chapter",
-    "summary": "Speech by Sir David Ramsden, Deputy Governor for Markets and Banking of the Bank of England, at the Bank of England, co-hosted by the Money, Macro and Finance Society, London, 28 September 2026.",
-    "smart_index": 35
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Launch of the Anti-Money Laundering and Combatting the Financing of Terrorism Graduate Programme",
-    "published_at": "2026-09-28T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260928-launch-amlcft-graduate-programme",
-    "summary": "Address by Dr Priscilla Muthoora Thakoor, Governor of the Bank of Mauritius, at the launch of the AML/CFT Graduate Programme, jointly offered by the Bank of Mauritius, the Financial Crimes Commission and the Financial Services Commission, Port Louis, 21 September 2026.",
-    "smart_index": 36
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Has Europe fully digested the new geoeconomic realities - and does it have the energy to cope with them",
-    "published_at": "2026-09-28T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260928-has-europe-fully-digested-new-geoeconomic-realities-and-does-it-have-energy-cope-them",
-    "summary": "Speech by Dr Joachim Nagel, President of the Deutsche Bundesbank, at the Annual Dinner of the Society of Professional Economists, London, 22 September 2026.",
-    "smart_index": 37
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "The leverage ratio and the output floor: complementarities and overlaps",
-    "published_at": "2026-09-28T00:00:00Z",
-    "url": "https://www.bis.org/publications/fsi-paper-29-leverage-ratio-and-output-floor-complementarities-and-overlaps",
-    "summary": "This paper examines analytically and empirically whether the Basel III leverage ratio (LR) and output floor (OF) requirements act as substitutes for or complements to each other and how they interact with risk‑based regulatory requirements.",
-    "smart_index": 38
-  },
-  {
-    "category": "Payments",
-    "source": "NACHA",
-    "title": "Request for Information: Should Secure Electronic Channels be Required for Exception Processing?",
-    "published_at": "2026-09-28T00:00:00Z",
-    "url": "https://www.nacha.org/news/request-information-should-secure-electronic-channels-be-required-exception-processing",
-    "summary": "",
-    "smart_index": 39
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Discount window modernization and treasury market functioning",
-    "published_at": "2026-09-28T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260928-discount-window-modernization-and-treasury-market-functioning",
-    "summary": "Speech by Mr Philip N Jefferson, Vice Chair of the Board of Governors of the Federal Reserve System, at the 2026 US Treasury Market Conference, organised by the Federal Reserve Bank of New York, New York City, 22 September 2026.",
-    "smart_index": 40
-  },
-  {
-    "category": "Banking",
-    "source": "OCC",
-    "title": "Remarks by Comptroller Gould before the Military Banking Summit 2026",
-    "published_at": "2026-09-28T00:00:00Z",
-    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-81.html",
-    "summary": "",
-    "smart_index": 41
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "We are raising the policy rate to dampen inflation",
-    "published_at": "2026-09-28T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260928-we-are-raising-policy-rate-dampen-inflation",
-    "summary": "Introductory statement by Ms Ida Wolden Bache, Governor of Norges Bank (Central Bank of Norway), at the press conference following Norway's announcement of the policy rate, Oslo, 24 September 2026.",
-    "smart_index": 42
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "L'Europe, C'est Nous",
-    "published_at": "2026-09-28T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260928-leurope-cest-nous",
-    "summary": "Remarks by Mr Gabriel Makhlouf, Governor of the Central Bank of Ireland, at the informal ECOFIN dinner, Dublin, 18 September 2026.",
-    "smart_index": 43
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Artificial intelligence - the new frontiers of risk",
-    "published_at": "2026-09-28T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260928-artificial-intelligence-new-frontiers-risk",
-    "summary": "Speech by Mr Denis Beau, First Deputy Governor of the Bank of France, to the Association des avocats en droit boursier, Paris, 9 September 2026.",
-    "smart_index": 44
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Back to school - passing Europe's triple test",
-    "published_at": "2026-09-28T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260928-back-school-passing-europes-triple-test",
-    "summary": "Keynote speech by Mr Olli Rehn, Governor of the Bank of Finland, at the OMFIF Nordic SSA Forum, Helsinki, 19 August 2026.",
-    "smart_index": 45
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "Press Release: Sunwest Bank Assumes All Deposits and Certain Assets of Nano Banc, Irvine, California",
-    "published_at": "2026-09-25T23:09:49Z",
-    "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/42c8901",
-    "summary": "PRESS RELEASE | SEPTEMBER 25, 2026 Sunwest Bank Assumes All Deposits and Certain Assets of Nano Banc, Irvine, California WASHINGTON—Nano Banc of Irvine, California was closed today by the California Department of Financial Protection and Innovation, which appointed the Federal Deposit Insurance Corporation (FDIC) as receiver. The FDIC entered into a purchase and assumption agr…",
-    "smart_index": 46
-  },
-  {
-    "category": "Banking",
-    "source": "FRB",
-    "title": "Federal Reserve Board announces approval of application by Peoples Bancorp Inc.",
-    "published_at": "2026-09-25T20:30:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260925a.htm",
-    "summary": "Federal Reserve Board announces approval of application by Peoples Bancorp Inc.",
-    "smart_index": 47
-  },
-  {
-    "category": "Payments",
-    "source": "FRB Payments",
-    "title": "Federal Reserve Board announces approval of application by Peoples Bancorp Inc.",
-    "published_at": "2026-09-25T20:30:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260925a.htm",
-    "summary": "Federal Reserve Board announces approval of application by Peoples Bancorp Inc.",
-    "smart_index": 48
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "Sunwest Bank Assumes All Deposits and Certain Assets of Nano Banc, Irvine, California",
-    "published_at": "2026-09-25T00:00:00Z",
-    "url": "https://www.fdic.gov/news/press-releases/2026/sunwest-bank-assumes-all-deposits-and-certain-assets-nano-banc-irvine",
-    "summary": "Nano Banc of Irvine, California was closed today by the California Department of Financial Protection and Innovation, which appointed the FDIC as receiver.",
-    "smart_index": 49
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Trusted execution environments for central banks",
-    "published_at": "2026-09-25T00:00:00Z",
-    "url": "https://www.bis.org/publications/paper-173-trusted-execution-environments-central-banks",
-    "summary": "This paper considers what TEEs can responsibly deliver for central banks, the conditions under which they are most effective and how they can be deployed without widening who must be trusted. It takes a balanced view, outlining core assurances and boundaries, highlighting implementation and governance dependencies and situating TEEs alongside alternative approaches to confiden…",
-    "smart_index": 50
-  },
-  {
-    "category": "Banking",
-    "source": "FRB",
-    "title": "Federal Reserve Board requests public comment on two proposals related to establishing a regulatory framework for Board-supervised payment stablecoin issuers under the GENIUS Act",
-    "published_at": "2026-09-24T18:30:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260924a.htm",
-    "summary": "Federal Reserve Board requests public comment on two proposals related to establishing a regulatory framework for Board-supervised payment stablecoin issuers under the GENIUS Act",
-    "smart_index": 51
-  },
-  {
-    "category": "Payments",
-    "source": "FRB Payments",
-    "title": "Federal Reserve Board requests public comment on two proposals related to establishing a regulatory framework for Board-supervised payment stablecoin issuers under the GENIUS Act",
-    "published_at": "2026-09-24T18:30:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260924a.htm",
-    "summary": "Federal Reserve Board requests public comment on two proposals related to establishing a regulatory framework for Board-supervised payment stablecoin issuers under the GENIUS Act",
-    "smart_index": 52
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Old workers, young machines: can AI and automation offset population ageing?",
-    "published_at": "2026-09-24T00:00:00Z",
-    "url": "https://www.bis.org/publications/bulletin-135-old-workers-young-machines-can-ai-and-automation-offset-population-ageing",
-    "summary": "Key takeawaysArtificial intelligence (AI) and robots have the potential to offset the macroeconomic consequences of an ageing workforce, but the ability to automate jobs depends on which industries are ageing.AI and robots substitute most readily for jobs in industries with younger workforces (eg finance), while older, high-employment industries (eg agriculture, health) have l…",
-    "smart_index": 53
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Trusted innovation - shaping the future of finance",
-    "published_at": "2026-09-24T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260924-trusted-innovation-shaping-future-finance",
-    "summary": "Keynote address by Mr Shirish Chandra Murmu, Deputy Governor of the Reserve Bank of India, at the Global Fintech Festival 2026, Mumbai, 11 September 2026.",
-    "smart_index": 54
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "A new age of capital - growth, sovereignty and AI",
-    "published_at": "2026-09-24T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260924-new-age-capital-growth-sovereignty-and-ai",
-    "summary": "Speech by Ms Christine Lagarde, President of the European Central Bank, at “Hofburg im Dialog – economy, europe, resilience”, Vienna, 14 September 2026.",
-    "smart_index": 55
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Banking regulators, supervisors and their watchers",
-    "published_at": "2026-09-24T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260924-banking-regulators-supervisors-and-their-watchers",
-    "summary": "Keynote speech by Prof Claudia Buch, Chair of the Supervisory Board of the European Central Bank, at the Watching European Financial Market Regulation and Supervision Conference, organised by Goethe University Frankfurt, Frankfurt am Main, 15 September 2026.",
-    "smart_index": 56
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Opening remarks - panel session on economics of innovation",
-    "published_at": "2026-09-24T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260924-opening-remarks-panel-session-economics-innovation",
-    "summary": "Opening remarks by Dr Joachim Nagel, President of the Deutsche Bundesbank, at the panel session on economics of innovation, at the Central Bank of Ireland conference “Trust and innovation – the future of finance\", Dublin, 18 September 2026.",
-    "smart_index": 57
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Transition and adjustment in changing times",
-    "published_at": "2026-09-24T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260924-transition-and-adjustment-changing-times",
-    "summary": "Speech by Mr Erik Thedéen, Governor of the Sveriges Riksbank, at the Central Bank of Ireland, Dublin, 18 September 2026.",
-    "smart_index": 58
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Finance for Europe's future - getting the foundations right",
-    "published_at": "2026-09-24T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260924-finance-europes-future-getting-foundations-right",
-    "summary": "Speech by Mr Gabriel Makhlouf, Governor of the Central Bank of Ireland, at the Eurofi Financial Forum Gala Dinner, Dublin, 17 September 2026.",
-    "smart_index": 59
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Navigating uncertainty and adapting to change",
-    "published_at": "2026-09-24T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260924-navigating-uncertainty-and-adapting-change",
-    "summary": "Remarks by Mr Tiff Macklem, Governor of the Bank of Canada, to Halifax Partnership, Halifax, Nova Scotia, 21 September 2026.",
-    "smart_index": 60
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Advancing digital financial literacy in Finland",
-    "published_at": "2026-09-24T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260924-advancing-digital-financial-literacy-finland",
-    "summary": "Opening remarks by Mr Olli Rehn, Governor of the Bank of Finland, at the “Advancing digital financial literacy in Finland” event, Bank of Finland Museum, Helsinki, 16 September 2026.",
-    "smart_index": 61
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Basel III risk-based capital and leverage ratios are stable while liquidity indicators show limited movements for large internationally active banks, latest Basel III monitoring exercise shows",
-    "published_at": "2026-09-23T00:00:00Z",
-    "url": "https://www.bis.org/media-releases/20260923-basel-iii-risk-based-capital-and-leverage-ratios-are-stable-while-liquidity-indicators-show",
-    "summary": "As of the end of 2025, Basel III risk-based capital and leverage ratios remained stable for large internationally active banks compared with June 2025. The average Liquidity Coverage Ratio (LCR) of Group 1 banks improved slightly, while the Net Stable Funding Ratio (NSFR) decreased slightly. The average impact of the Basel III framework on Tier 1 minimum required capital (MRC)…",
-    "smart_index": 62
-  },
-  {
-    "category": "Banking",
-    "source": "OCC",
-    "title": "OCC Reports Mortgage Performance for Second Quarter of 2026",
-    "published_at": "2026-09-23T00:00:00Z",
-    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-80.html",
-    "summary": "",
-    "smart_index": 63
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Unraveling the cobweb of global imbalances: drivers, vulnerabilities, and adjustment scenarios",
-    "published_at": "2026-09-23T00:00:00Z",
-    "url": "https://www.bis.org/publications/working-paper-1379-unraveling-cobweb-global-imbalances-drivers-vulnerabilities-and-adjustment-scenarios",
-    "summary": "This paper analyses the evolution and drivers of the stock of global imbalances in order to assess associated vulnerabilities and potential adjustment scenarios. These imbalances have recently increased sharply, with a deterioration in the US net international investment position (NIIP) mirrored by NIIP improvements in most other major economies.",
-    "smart_index": 64
-  },
-  {
-    "category": "Banking",
-    "source": "FRB",
-    "title": "Federal Reserve Board announces approval of application by BancFirst Corporation",
-    "published_at": "2026-09-22T20:30:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260922a.htm",
-    "summary": "Federal Reserve Board announces approval of application by BancFirst Corporation",
-    "smart_index": 65
-  },
-  {
-    "category": "Payments",
-    "source": "FRB Payments",
-    "title": "Federal Reserve Board announces approval of application by BancFirst Corporation",
-    "published_at": "2026-09-22T20:30:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260922a.htm",
-    "summary": "Federal Reserve Board announces approval of application by BancFirst Corporation",
-    "smart_index": 66
-  },
-  {
-    "category": "OFAC",
-    "source": "Treasury",
-    "title": "Statements & Remarks",
-    "published_at": "2026-09-22T15:05:00Z",
-    "url": "https://home.treasury.gov/news/press-releases/statements-remarks",
-    "summary": "The Department of the Treasury manages federal finances, collects taxes and duties, enforces finance and tax laws, and protects the nation's financial systems.",
-    "smart_index": 67
-  },
-  {
-    "category": "Payments",
-    "source": "NACHA",
-    "title": "Redefining ‘Banking Day’ in the Nacha Rules: Your Input is Needed",
-    "published_at": "2026-09-22T00:00:00Z",
-    "url": "https://www.nacha.org/news/redefining-banking-day-nacha-rules-your-input-needed",
-    "summary": "",
-    "smart_index": 68
-  },
-  {
-    "category": "Federal Register",
-    "source": "Federal Register",
-    "title": "Merger Transactions",
-    "published_at": "2026-09-22T00:00:00Z",
-    "url": "https://www.federalregister.gov/documents/2026/09/22/2026-19308/merger-transactions",
-    "summary": "The Federal Deposit Insurance Corporation (FDIC) is inviting comment on a proposed rule that would fundamentally reform important aspects of the FDIC's approach to processing and evaluating merger transactions subject to the Bank Merger Act (BMA). Notable reforms under the proposed rule would include: accounting for credit unions and centrally booked deposits in the initial co…",
-    "fr_tags": [
-      "agency:federal-deposit-insurance-corporation",
-      "type:proposed-rule"
-    ],
-    "fedreg_document_number": "2026-19308",
-    "smart_index": 69
-  },
-  {
-    "category": "Federal Register",
-    "source": "Federal Register",
-    "title": "Unsafe or Unsound Practices, Matters Requiring Attention; Correction",
-    "published_at": "2026-09-22T00:00:00Z",
-    "url": "https://www.federalregister.gov/documents/2026/09/22/2026-19312/unsafe-or-unsound-practices-matters-requiring-attention-correction",
-    "summary": "The Office of the Comptroller of the Currency (OCC) and the Federal Deposit Insurance Corporation (FDIC) published a final rule in the Federal Register of September 1, 2026, to define the term \"unsafe or unsound practice\" for purposes of section 8 of the Federal Deposit Insurance Act and to revise the supervisory framework for the issuance of matters requiring attention and ot…",
-    "fr_tags": [
-      "agency:comptroller-of-the-currency",
-      "agency:federal-deposit-insurance-corporation",
-      "agency:treasury-department",
-      "type:rule"
-    ],
-    "fedreg_document_number": "2026-19312",
-    "smart_index": 70
-  },
-  {
-    "category": "Federal Register",
-    "source": "Federal Register",
-    "title": "State Bank Parity",
-    "published_at": "2026-09-22T00:00:00Z",
-    "url": "https://www.federalregister.gov/documents/2026/09/22/2026-19310/state-bank-parity",
-    "summary": "The FDIC is proposing amendments to its regulations to recognize parity between out-of-State State banks and national banks concerning the application of host State laws when State banks provide services outside of their chartering State. Under the proposed rule, when host State laws do not apply to a national bank, those laws would similarly not apply to an out-of-State State…",
-    "fr_tags": [
-      "agency:federal-deposit-insurance-corporation",
-      "type:proposed-rule"
-    ],
-    "fedreg_document_number": "2026-19310",
-    "smart_index": 71
-  },
-  {
-    "category": "Federal Register",
-    "source": "Federal Register",
-    "title": "Part 572; Anthropomorphic Test Devices; Test Device for Human Occupant Restraint 50th Percentile Adult Male Dummy (THOR-50M)",
-    "published_at": "2026-09-22T00:00:00Z",
-    "url": "https://www.federalregister.gov/documents/2026/09/22/2026-19370/part-572-anthropomorphic-test-devices-test-device-for-human-occupant-restraint-50th-percentile-adult",
-    "summary": "This document supplements NHTSA's September 2023 notice of proposed rulemaking to amend NHTSA's regulations to include an advanced crash test dummy (the Test Device for Human Occupant Restraint (THOR) 50th percentile adult male) by requesting comment on specifying an additional spine configuration and an alternative to the face foam, and announcing the availability of addition…",
-    "fr_tags": [
-      "agency:national-highway-traffic-safety-administration",
-      "agency:transportation-department",
-      "type:proposed-rule"
-    ],
-    "fedreg_document_number": "2026-19370",
-    "smart_index": 72
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Statement - base rate of the National Bank of Kazakhstan",
-    "published_at": "2026-09-22T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260922-statement-base-rate-national-bank-kazakhstan",
-    "summary": "Statement by Mr Timur M Suleimenov, Governor of the National Bank of Kazakhstan, on the base rate of the National Bank of Kazakhstan, Astana, 4 September 2026.",
-    "smart_index": 73
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Europe seen from Normandy",
-    "published_at": "2026-09-22T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260922-europe-seen-normandy",
-    "summary": "Speech by Ms Christine Lagarde, President of the European Central Bank, at the Fête de la Pomme, Épreville-en-Lieuvin, 12 September 2026.",
-    "smart_index": 74
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "The future of euro cash - trusted today, designed for tomorrow",
-    "published_at": "2026-09-22T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260922-future-euro-cash-trusted-today-designed-tomorrow",
-    "summary": "Keynote speech by Mr Piero Cipollone, Member of the Executive Board of the European Central Bank, at the House of the Euro, Brussels, 14 September 2026.",
-    "smart_index": 75
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Opening statement - House of Representatives Standing Committee on Economics",
-    "published_at": "2026-09-22T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260922-opening-statement-house-representatives-standing-committee-economics",
-    "summary": "Opening statement by Ms Michele Bullock, Governor of the Reserve Bank of Australia, to the House of Representatives Standing Committee on Economics, Canberra, 18 September 2026.",
-    "smart_index": 76
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "The importance of being earnest - building a simpler and more competitive European banking market",
-    "published_at": "2026-09-22T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260922-importance-being-earnest-building-simpler-and-more-competitive-european-banking-market",
-    "summary": "Speech by Mr Emmanuel Moulin, Governor of the Bank of France, at Eurofi, Dublin, 18 September 2026.",
-    "smart_index": 77
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Building the financial system of the future - trusted, connected and resilient",
-    "published_at": "2026-09-21T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260921-building-financial-system-future-trusted-connected-and-resilient",
-    "summary": "Special address by Mr Chia Der Jiun, Managing Director of the Monetary Authority of Singapore, at the Global Fintech Festival 2026, Mumbai, 11 September 2026.",
-    "smart_index": 78
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Shaping the next decade of finance - technology, trust and innovation",
-    "published_at": "2026-09-21T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260921-shaping-next-decade-finance-technology-trust-and-innovation",
-    "summary": "Keynote address by Mr Sanjay Malhotra, Governor of the Reserve Bank of India, at the Global Fintech Festival 2026, Mumbai, 10 September 2026.",
-    "smart_index": 79
-  },
-  {
-    "category": "Banking",
-    "source": "FRB",
-    "title": "Regulatory Reform",
-    "published_at": "2026-09-21T00:00:00Z",
-    "url": "https://www.federalreserve.gov/reform.htm",
-    "summary": "The Federal Reserve Board of Governors in Washington DC.",
-    "smart_index": 80
-  },
-  {
-    "category": "Payments",
-    "source": "FRB Payments",
-    "title": "Regulatory Reform",
-    "published_at": "2026-09-21T00:00:00Z",
-    "url": "https://www.federalreserve.gov/reform.htm",
-    "summary": "The Federal Reserve Board of Governors in Washington DC.",
-    "smart_index": 81
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Economic activity, prices, and monetary policy in Japan",
-    "published_at": "2026-09-21T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260921-economic-activity-prices-and-monetary-policy-japan",
-    "summary": "Speech by Mr Kazuyuki Masu, Member of the Policy Board of the Bank of Japan, at a meeting with local leaders, Fukui, 10 September 2026.",
-    "smart_index": 82
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "What is money?",
-    "published_at": "2026-09-21T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260921-what-money",
-    "summary": "Speech by Ms Anna Seim, Deputy Governor of the Sveriges Riksbank, at the Economy Museum, Stockholm, 9 September 2026.",
-    "smart_index": 83
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "Press Release: FDIC Releases Results of Summary of Deposits Annual Survey",
-    "published_at": "2026-09-18T15:17:39Z",
-    "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/42b6691",
-    "summary": "PRESS RELEASE | SEPTEMBER 18, 2026 FDIC Releases Results of Summary of Deposits Annual Survey WASHINGTON—The Federal Deposit Insurance Corporation (FDIC) today released results of its annual survey of branch office deposits for all FDIC-insured institutions as of June 30, 2026. The FDIC’s Summary of Deposits (SOD) provides branch-level deposit information for more than 75,000…",
-    "smart_index": 84
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "FDIC Releases Results of Summary of Deposits Annual Survey",
-    "published_at": "2026-09-18T00:00:00Z",
-    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-releases-results-summary-deposits-annual-survey",
-    "summary": "FDIC today released results of its annual survey of branch office deposits for all FDIC-insured institutions as of June 30, 2026.",
-    "smart_index": 85
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "FDIC Board of Directors Meeting",
-    "published_at": "2026-09-17T14:42:43Z",
-    "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/42aca83",
-    "summary": "BOARD MEETING | SEPTEMBER 17, 2026 FDIC Board of Directors Meeting Today, the Federal Deposit Insurance Corporation’s Board of Directors met in open session to consider the following matters. Materials and information relative to the open Board actions are available on the Board Matters webpage . Items Addressed in Open Session: Notice of Proposed Rulemaking: Merger Transactio…",
-    "smart_index": 86
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "FDIC Board of Directors Approves Proposed Rule on State Bank Parity",
-    "published_at": "2026-09-17T00:00:00Z",
-    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-directors-approves-proposed-rule-state-bank-parity",
-    "summary": "FDIC Board of Directors today approved an NPR that would amend the agency’s regulations to promote parity between state banks and national banks.",
-    "smart_index": 87
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "FDIC Board of Directors Approves Proposed Rule to Modernize and Reform the FDIC’s Framework for Reviewing Bank Merger Transactions",
-    "published_at": "2026-09-17T00:00:00Z",
-    "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-directors-approves-proposed-rule-modernize-and-reform-fdics",
-    "summary": "FDIC Board of Directors today approved an NPR that would modernize and reform the process by which the FDIC reviews merger transactions under the BMA",
-    "smart_index": 88
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Maritime chokepoints and the global economy: evidence from the Strait of Hormuz",
-    "published_at": "2026-09-17T00:00:00Z",
-    "url": "https://www.bis.org/publications/working-paper-1378-maritime-chokepoints-and-the-global-economy-evidence-strait-hormuz",
-    "summary": "The conflict in the Middle East and the subsequent disruption of traffic in the Strait of Hormuz have triggered an unprecedented shock to the global economy. Using historical data from the IMF/University of Oxford Portwatch database on maritime traffic, this paper empirically examines some of the potential economic and financial consequences of disruptions to traffic in the St…",
-    "smart_index": 89
-  },
-  {
-    "category": "Banking",
-    "source": "FRB",
-    "title": "Federal Reserve issues FOMC statement",
-    "published_at": "2026-09-16T18:00:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
-    "summary": "Federal Reserve issues FOMC statement",
-    "smart_index": 90
-  },
-  {
-    "category": "Banking",
-    "source": "FRB",
-    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-    "published_at": "2026-09-16T18:00:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
-    "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-    "smart_index": 91
-  },
-  {
-    "category": "Payments",
-    "source": "FRB Payments",
-    "title": "Federal Reserve issues FOMC statement",
-    "published_at": "2026-09-16T18:00:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
-    "summary": "Federal Reserve issues FOMC statement",
-    "smart_index": 92
-  },
-  {
-    "category": "Payments",
-    "source": "FRB Payments",
-    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-    "published_at": "2026-09-16T18:00:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916b.htm",
-    "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting",
-    "smart_index": 93
-  },
-  {
-    "category": "OFAC",
-    "source": "FinCEN",
-    "title": "Treasury Convenes Global Financial Institutions to Advance Operation Economic Outcast",
-    "published_at": "2026-09-16T12:00:00Z",
-    "url": "https://www.fincen.gov/news/news-releases/treasury-convenes-global-financial-institutions-advance-operation-economic",
-    "summary": "WASHINGTON—Today, the U.S. Department of the Treasury’s (Treasury) Financial Crimes Enforcement Network (FinCEN) led a FinCEN Exchange with global financial institutions to advance Operation Economic Outcast. The event armed financial institutions with the information they need to shut down revenue streams and procurement networks tied to the Iranian regime.",
-    "smart_index": 94
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "From heritage to renewal - building Europe’s future",
-    "published_at": "2026-09-16T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260916-heritage-renewal-building-europes-future",
-    "summary": "Speech by Dr Joachim Nagel, President of the Deutsche Bundesbank, at the gala dinner of the Deutsche Bundesbank on the occasion of the external ECB Governing Council meeting, Berlin, 9 September 2026.",
-    "smart_index": 95
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "The economic outlook and some comments on my policy communication",
-    "published_at": "2026-09-16T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260916-economic-outlook-and-some-comments-my-policy-communication",
-    "summary": "Speech by Mr Christopher J Waller, Member of the Board of Governors of the Federal Reserve System, at Reuters NEXT Newsmaker Interview, Washington DC, 3 September 2026.",
-    "smart_index": 96
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Emerging technologies in finance - the imperatives of purpose, prudence, and policy",
-    "published_at": "2026-09-16T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260916-emerging-technologies-finance-imperatives-purpose-prudence-and-policy",
-    "summary": "Keynote address by Mr Rohit Jain, Deputy Governor of the Reserve Bank of India, at theGlobal Fintech Fest 2026, Mumba, 9 September 2026.",
-    "smart_index": 97
-  },
-  {
-    "category": "Payments",
-    "source": "NACHA",
-    "title": "10 Years of Same Day ACH is Just the Beginning",
-    "published_at": "2026-09-16T00:00:00Z",
-    "url": "https://www.nacha.org/news/10-years-same-day-ach-just-beginning",
-    "summary": "",
-    "smart_index": 98
-  },
-  {
-    "category": "Banking",
-    "source": "FRB",
-    "title": "News & Events",
-    "published_at": "2026-09-16T00:00:00Z",
-    "url": "https://www.federalreserve.gov/newsevents.htm",
-    "summary": "The Federal Reserve Board of Governors in Washington DC.",
-    "smart_index": 99
-  },
-  {
-    "category": "Banking",
-    "source": "FRB",
-    "title": "2026 FOMC",
-    "published_at": "2026-09-16T00:00:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press-fomc.htm",
-    "summary": "The Federal Reserve Board of Governors in Washington DC.",
-    "smart_index": 100
-  },
-  {
-    "category": "Payments",
-    "source": "FRB Payments",
-    "title": "News & Events",
-    "published_at": "2026-09-16T00:00:00Z",
-    "url": "https://www.federalreserve.gov/newsevents.htm",
-    "summary": "The Federal Reserve Board of Governors in Washington DC.",
-    "smart_index": 101
-  },
-  {
-    "category": "Payments",
-    "source": "FRB Payments",
-    "title": "2026 FOMC",
-    "published_at": "2026-09-16T00:00:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press-fomc.htm",
-    "summary": "The Federal Reserve Board of Governors in Washington DC.",
-    "smart_index": 102
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Economic activity, prices, and monetary policy in Japan",
-    "published_at": "2026-09-16T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260916-economic-activity-prices-and-monetary-policy-japan",
-    "summary": "Speech by Mr Hajime Takata, Member of the Policy Board of the Bank of Japan, at a meeting with local leaders, Sapporo, 2 September 2026.",
-    "smart_index": 103
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Financial markets as the engine of Uganda's tenfold economic transformation",
-    "published_at": "2026-09-16T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260916-financial-markets-engine-ugandas-tenfold-economic-transformation",
-    "summary": "Keynote speech by Prof Augustus Nuwagaba, Deputy Governor of the Bank of Uganda, at the ACI Uganda Dealers' Meeting “Financial markets as the engine of Uganda's tenfold economic transformation”, Kololo, 28 August 2026.",
-    "smart_index": 104
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "Sunshine Act Notice: FDIC Board of Directors Meeting",
-    "published_at": "2026-09-15T14:57:18Z",
-    "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/42aa4ac",
-    "summary": "SUNSHINE ACT MEETING NOTICE The FDIC Board of Directors will meet in an open session: Date and Time: Thursday, September 17, 2026 | 10:00 a.m. ET Place: The Board meeting will be open to public observation by webcast . Members of the media should contact the Office of Communications by Wednesday, September 16, at MediaRequests@FDIC.gov to attend in person from FDIC Headquarter…",
-    "smart_index": 105
-  },
-  {
-    "category": "Federal Register",
-    "source": "Federal Register",
-    "title": "Proposed Third-Party Risk Management Guidance",
-    "published_at": "2026-09-15T00:00:00Z",
-    "url": "https://www.federalregister.gov/documents/2026/09/15/2026-18859/proposed-third-party-risk-management-guidance",
-    "summary": "The OCC, Board, FDIC, and NCUA (collectively, the agencies) invite comments on this proposed third-party risk management guidance. The proposed guidance would reflect the agencies' supervisory experience and lessons learned through examining banking organizations' third-party risk management practices. In particular, the proposed guidance would discuss the potential benefits t…",
-    "fr_tags": [
-      "agency:comptroller-of-the-currency",
-      "agency:federal-deposit-insurance-corporation",
-      "agency:federal-reserve-system",
-      "agency:national-credit-union-administration",
-      "agency:treasury-department",
-      "type:notice"
-    ],
-    "fedreg_document_number": "2026-18859",
-    "smart_index": 106
-  },
-  {
-    "category": "Federal Register",
-    "source": "Federal Register",
-    "title": "Proposed Third-Party Risk Management Guide for Traditional Community Banking Organizations",
-    "published_at": "2026-09-15T00:00:00Z",
-    "url": "https://www.federalregister.gov/documents/2026/09/15/2026-18852/proposed-third-party-risk-management-guide-for-traditional-community-banking-organizations",
-    "summary": "The Board invites comment on a proposed guide for traditional community banking organizations on managing risks associated with third-party relationships. The proposed guide would reflect the Board's supervisory experience and lessons learned through examining community banking organizations' third-party risk management practices. In particular, the proposed guide would discus…",
-    "fr_tags": [
-      "agency:federal-reserve-system",
-      "type:notice"
-    ],
-    "fedreg_document_number": "2026-18852",
-    "smart_index": 107
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Hidden by complexity? Measuring stablecoin, crypto and decentralised finance ecosystems",
-    "published_at": "2026-09-15T00:00:00Z",
-    "url": "https://www.bis.org/publications/working-paper-1377-hidden-complexity-measuring-stablecoin-crypto-and-decentralised-finance-ecosystems",
-    "summary": "Decentralised finance data presents a distinctive paradox: while every data point is publicly recorded and accessible, deriving meaningful insights is obscured by the scale, fragmentation and complexity of the ecosystem. Key metrics illustrate that the rapidly evolving DeFi ecosystem introduces unique challenges for economic and financial research in accurately capturing finan…",
-    "smart_index": 108
-  },
-  {
-    "category": "Federal Register",
-    "source": "Federal Register",
-    "title": "Expanded Examination Cycle for Certain Small Insured Depository Institutions and U.S. Branches and Agencies of Foreign Banks",
-    "published_at": "2026-09-14T00:00:00Z",
-    "url": "https://www.federalregister.gov/documents/2026/09/14/2026-18766/expanded-examination-cycle-for-certain-small-insured-depository-institutions-and-us-branches-and",
-    "summary": "The OCC, Board, and FDIC (collectively, the Agencies) are jointly issuing and requesting public comment on an interim final rule to implement section 903 of the 21st Century ROAD to Housing Act. The interim final rule raises the asset threshold for certain supervised institutions with less than $6 billion in total assets to qualify for an 18-month on-site examination cycle. Th…",
-    "fr_tags": [
-      "agency:comptroller-of-the-currency",
-      "agency:federal-deposit-insurance-corporation",
-      "agency:federal-reserve-system",
-      "agency:treasury-department",
-      "type:rule"
-    ],
-    "fedreg_document_number": "2026-18766",
-    "smart_index": 109
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "Press Release: Joint Readout of Principals’ Meeting of UK and U.S. Authorities Regarding Central Counterparty Resolution",
-    "published_at": "2026-09-11T15:01:03Z",
-    "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/429c028",
-    "summary": "PRESS RELEASE | SEPTEMBER 11, 2026 Joint Readout of Principals’ Meeting of UK and U.S. Authorities Regarding Central Counterparty Resolution WASHINGTON—Senior officials from the Bank of England, Federal Deposit Insurance Corporation, Commodity Futures Trading Commission, Securities and Exchange Commission, and Federal Reserve Board convened for a tabletop exercise on September…",
-    "smart_index": 110
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "Press Release: Agencies Seek Comment on Proposed Third-Party Risk Management Guidance and Issue Statement on Community Bank Engagement with Core Service Providers",
-    "published_at": "2026-09-11T14:05:21Z",
-    "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/42943e6",
-    "summary": "PRESS RELEASE | SEPTEMBER 11, 2026 Agencies Seek Comment on Proposed Third-Party Risk Management Guidance and Issue Statement on Community Bank Engagement with Core Service Providers WASHINGTON— Today the Federal Deposit Insurance Corporation, the Federal Reserve Board, the National Credit Union Administration, and the Office of the Comptroller of the Currency (collectively, t…",
-    "smart_index": 111
-  },
-  {
-    "category": "Payments",
-    "source": "FRB Payments",
-    "title": "Agencies seek comment on proposed third-party risk management guidance and issue statement on community bank engagement with core service providers",
-    "published_at": "2026-09-11T14:00:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260911a.htm",
-    "summary": "Agencies seek comment on proposed third-party risk management guidance and issue statement on community bank engagement with core service providers",
-    "smart_index": 112
-  },
-  {
-    "category": "Banking",
-    "source": "FRB",
-    "title": "Agencies seek comment on proposed third-party risk management guidance and issue statement on community bank engagement with core service providers",
-    "published_at": "2026-09-11T14:00:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260911a.htm",
-    "summary": "Agencies seek comment on proposed third-party risk management guidance and issue statement on community bank engagement with core service providers",
-    "smart_index": 113
-  },
-  {
-    "category": "Banking",
-    "source": "OCC",
-    "title": "Agencies Seek Comment on Proposed Third-Party Risk Management Guidance and Issue Statement on Community Bank Engagement with Core Service Providers",
-    "published_at": "2026-09-11T00:00:00Z",
-    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-77.html",
-    "summary": "",
-    "smart_index": 114
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "Agencies Seek Comment on Proposed Third-Party Risk Management Guidance and Issue Statement on Community Bank Engagement with Core Service Providers",
-    "published_at": "2026-09-11T00:00:00Z",
-    "url": "https://www.fdic.gov/news/press-releases/2026/agencies-seek-comment-proposed-third-party-risk-management-guidance-and",
-    "summary": "Requested comment on proposed guidance to assist financial institutions with managing risks associated with third-party relationships.",
-    "smart_index": 115
-  },
-  {
-    "category": "Banking",
-    "source": "OCC",
-    "title": "OCC Delivers on Community Bank Comeback, Reduces Burden for Third-Party Risk Management",
-    "published_at": "2026-09-11T00:00:00Z",
-    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-78.html",
-    "summary": "",
-    "smart_index": 116
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "Joint Readout of Principals’ Meeting of UK and U.S. Authorities Regarding Central Counterparty Resolution",
-    "published_at": "2026-09-11T00:00:00Z",
-    "url": "https://www.fdic.gov/news/press-releases/2026/joint-readout-principals-meeting-uk-and-us-authorities-regarding-central",
-    "summary": "The agencies convened for a tabletop exercise on September 3, 2026, to discuss certain issues relating to the hypothetical resolution of central counterparties.",
-    "smart_index": 117
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Global economic outlook, AI and innovation",
-    "published_at": "2026-09-11T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260916-global-economic-outlook-ai-and-innovation",
-    "summary": "Interview with Mr Pablo Hernández de Cos, General Manager of the BIS, with India's Economic Times, conducted by Ms Deepshikha Sikarwar, 11 September 2026.",
-    "smart_index": 118
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "Press Release: Agencies Reduce Regulatory Burden for Community Banks, Increase Eligibility for 18-Month Exam Cycle",
-    "published_at": "2026-09-10T20:01:57Z",
-    "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4292db4",
-    "summary": "PRESS RELEASE | SEPTEMBER 10, 2026 Agencies Reduce Regulatory Burden for Community Banks, Increase Eligibility for 18-Month Exam Cycle WASHINGTON— The federal bank regulatory agencies today issued an interim final rule increasing the number of community banks eligible for an 18-month exam cycle. The 21st Century ROAD to Housing Act increased the total asset threshold from $3 b…",
-    "smart_index": 119
-  },
-  {
-    "category": "Payments",
-    "source": "FRB Payments",
-    "title": "Agencies reduce regulatory burden for community banks, increase eligibility for 18-month exam cycle",
-    "published_at": "2026-09-10T20:00:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260910a.htm",
-    "summary": "Agencies reduce regulatory burden for community banks, increase eligibility for 18-month exam cycle",
-    "smart_index": 120
-  },
-  {
-    "category": "Banking",
-    "source": "FRB",
-    "title": "Agencies reduce regulatory burden for community banks, increase eligibility for 18-month exam cycle",
-    "published_at": "2026-09-10T20:00:00Z",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260910a.htm",
-    "summary": "Agencies reduce regulatory burden for community banks, increase eligibility for 18-month exam cycle",
-    "smart_index": 121
-  },
-  {
-    "category": "Compliance Watch",
-    "source": "TBA",
-    "title": "Regulators expand 18-month exam cycle eligibility to more community banks",
-    "published_at": "2026-09-10T16:57:48Z",
-    "url": "https://www.texasbankers.com/regulators-expand-18-month-exam-cycle-eligibility-to-more-community-banks/",
-    "summary": "More community banks will qualify for longer intervals between on-site exams under an interim final rule issued by the Office of the Comptroller of the Currency, the Federal Deposit Insurance Corporation and the Federal Reserve, raising the asset threshold for the 18-month exam cycle from $3 billion to $6 billion. The higher threshold, mandated by […] The post Regulators expan…",
-    "smart_index": 122
-  },
-  {
-    "category": "OFAC",
-    "source": "FinCEN",
-    "title": "FinCEN Issues Whistleblower Bulletin on Iran-Related Illicit Finance",
-    "published_at": "2026-09-10T12:00:00Z",
-    "url": "https://www.fincen.gov/news/news-releases/fincen-issues-whistleblower-bulletin-iran-related-illicit-finance",
-    "summary": "Today, the U.S. Department of the Treasury’s Financial Crimes Enforcement Network (FinCEN) is issuing a Whistleblower Bulletin in support of Operation Economic Outcast. FinCEN maintains a whistleblower incentive program for the public to submit information about violations of certain statutes enforced by Treasury and the Department of Justice, including the Bank Secrecy Act (B…",
-    "smart_index": 123
-  },
-  {
-    "category": "Banking",
-    "source": "FDIC",
-    "title": "Agencies Reduce Regulatory Burden for Community Banks, Increase Eligibility for 18-Month Exam Cycle",
-    "published_at": "2026-09-10T00:00:00Z",
-    "url": "https://www.fdic.gov/news/press-releases/2026/agencies-reduce-regulatory-burden-community-banks-increase-eligibility-18",
-    "summary": "The federal bank regulatory agencies today issued an interim final rule increasing the number of community banks eligible for an 18-month exam cycle.",
-    "smart_index": 124
-  },
-  {
-    "category": "Banking",
-    "source": "OCC",
-    "title": "Agencies Reduce Regulatory Burden for Community Banks, Increase Eligibility for 18-Month Exam Cycle",
-    "published_at": "2026-09-10T00:00:00Z",
-    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-75.html",
-    "summary": "",
-    "smart_index": 125
-  },
-  {
-    "category": "Banking",
-    "source": "OCC",
-    "title": "OCC Advances Community Bank Comeback, Reduces Exam Burden for Smallest Institutions",
-    "published_at": "2026-09-10T00:00:00Z",
-    "url": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-76.html",
-    "summary": "",
-    "smart_index": 126
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Artificial intelligence, growth and financial stability: challenges for central banks",
-    "published_at": "2026-09-10T00:00:00Z",
-    "url": "https://www.bis.org/speeches/20260910-artificial-intelligence-growth-and-financial-stability-challenges-central-banks",
-    "summary": "Speech by Mr Pablo Hernández de Cos, General Manager of the BIS, at the Global Fintech Fest 2026, Mumbai, India, 10 September 2026.",
-    "smart_index": 127
-  },
-  {
-    "category": "Compliance Watch",
-    "source": "TBA",
-    "title": "FDIC to issue stablecoin rulemaking by year’s end, according to Chair",
-    "published_at": "2026-09-09T16:16:19Z",
-    "url": "https://www.texasbankers.com/fdic-to-issue-stablecoin-rulemaking-by-years-end-according-to-chair/",
-    "summary": "The Federal Deposit Insurance Corporation plans to issue a final rulemaking before the end of the year to establish an application process and prudential requirements for stablecoin issuers under its jurisdiction, likely not until after the Office of the Comptroller of the Currency issues its own stablecoin rules, FDIC Chairman Travis Hill said during a […] The post FDIC to is…",
-    "smart_index": 128
-  },
-  {
-    "category": "OFAC",
-    "source": "FinCEN",
-    "title": "FinCEN Issues Financial Trend Analysis on Health Care Fraud",
-    "published_at": "2026-09-09T12:00:00Z",
-    "url": "https://www.fincen.gov/news/news-releases/fincen-issues-financial-trend-analysis-health-care-fraud",
-    "summary": "Today, the U.S. Department of the Treasury's Financial Crimes Enforcement Network (FinCEN) issued a Financial Trend Analysis identifying approximately $17.5 billion in suspicious financial activity potentially linked to health care fraud, underscoring the Trump Administration’s commitment to eliminating fraud, protecting taxpayers, and safeguarding the integrity of federal hea…",
-    "smart_index": 129
-  },
-  {
-    "category": "Payments",
-    "source": "NACHA",
-    "title": "New Nacha Payments Innovation Alliance Project Team Focused on Stablecoins and Tokenized Deposits",
-    "published_at": "2026-09-09T00:00:00Z",
-    "url": "https://www.nacha.org/news/new-nacha-payments-innovation-alliance-project-team-focused-stablecoins-and-tokenized-deposits",
-    "summary": "",
-    "smart_index": 130
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "When machines attack: frontier AI cyber threats and policy responses in the financial sector",
-    "published_at": "2026-09-09T00:00:00Z",
-    "url": "https://www.bis.org/publications/fsi-paper-28-when-machines-attack-frontier-ai-cyber-threats-and-policy-responses-financial-sector",
-    "summary": "Frontier artificial intelligence (AI) models are a game changer in the cyber threat landscape. Unlike earlier generations of AI models, they can autonomously identify critical vulnerabilities, develop effective exploits and conduct increasingly complex multi-step cyber operations, thus reducing the expertise, time and resources needed to carry out sophisticated attacks. At the…",
-    "smart_index": 131
-  },
-  {
-    "category": "OFAC",
-    "source": "FinCEN",
-    "title": "FinCEN Issues Frequently Asked Questions Regarding Treatment of Verifiable Digital Credentials Under the Customer Identification Program Rule",
-    "published_at": "2026-09-08T12:00:00Z",
-    "url": "https://www.fincen.gov/news/news-releases/fincen-issues-frequently-asked-questions-regarding-treatment-verifiable-digital",
-    "summary": "Today, the U.S.",
-    "smart_index": 132
-  },
-  {
-    "category": "OFAC",
-    "source": "FinCEN",
-    "title": "FinCEN Issues Alert to Counter Iranian Procurement Efforts for Its Commercial Aviation Industry",
-    "published_at": "2026-09-08T12:00:00Z",
-    "url": "https://www.fincen.gov/news/news-releases/fincen-issues-alert-counter-iranian-procurement-efforts-its-commercial-aviation",
-    "summary": "Today, the U.S. Department of the Treasury’s Financial Crimes Enforcement Network (FinCEN) is issuing an Alert to assist financial institutions in identifying and reporting procurement networks supporting Iran’s aviation industry, which the Iranian regime uses to transport weapons, funds, and personnel in support the Islamic Revolutionary Guard Corps (IRGC) and its terrorist p…",
-    "smart_index": 133
-  },
-  {
-    "category": "Payments",
-    "source": "NACHA",
-    "title": "To Help Ensure ACH Rules Compliance You Need the New ACH Compliance Manual",
-    "published_at": "2026-09-08T00:00:00Z",
-    "url": "https://www.nacha.org/news/help-ensure-ach-rules-compliance-you-need-new-ach-compliance-manual",
-    "summary": "",
-    "smart_index": 134
-  },
-  {
-    "category": "Federal Register",
-    "source": "Federal Register",
-    "title": "Agency Information Collection Activities: Information Collection Renewal; Submission for OMB Review; Supervisory Guidance: Supervisory Review Process of Capital Adequacy (Pillar 2) Related to the Implementation of the B…",
-    "published_at": "2026-09-08T00:00:00Z",
-    "url": "https://www.federalregister.gov/documents/2026/09/08/2026-18259/agency-information-collection-activities-information-collection-renewal-submission-for-omb-review",
-    "summary": "The OCC, as part of its continuing effort to reduce paperwork and respondent burden, invites comment on a continuing information collection, as required by the Paperwork Reduction Act of 1995 (PRA). In accordance with the requirements of the PRA, the OCC may not conduct or sponsor, and the respondent is not required to respond to, an information collection unless it displays a…",
-    "fr_tags": [
-      "agency:comptroller-of-the-currency",
-      "agency:treasury-department",
-      "type:notice"
-    ],
-    "fedreg_document_number": "2026-18259",
-    "smart_index": 135
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Global standard-setting bodies publish a toolkit for cyber resilience at FMIs and a discussion paper on FMIs’ reliance on third-party service providers",
-    "published_at": "2026-09-08T00:00:00Z",
-    "url": "https://www.bis.org/media-releases/20260908-global-standard-setting-bodies-publish-toolkit-cyber-resilience-fmis-and-discussion-paper-fmis",
-    "summary": "CPMI-IOSCO are seeking input from stakeholders on a cyber resilience toolkit for financial market infrastructures (FMIs) and on risks to FMIs from third-party service providers. The Cyber resilience toolkit: practical considerations for FMIs supports FMIs in strengthening their cyber resilience frameworks. The discussion paper FMIs’ reliance on third-party service providers: c…",
-    "smart_index": 136
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "What determines banks' excess demand for reserves?",
-    "published_at": "2026-09-07T00:00:00Z",
-    "url": "https://www.bis.org/publications/working-paper-1376-what-determines-banks-excess-demand-reserves",
-    "summary": "The amount of central bank reserves to supply has become a highly contentious policy issue for many central banks that shrink their balance sheets which were built up during quantitative easing.",
-    "smart_index": 137
-  },
-  {
-    "category": "OFAC",
-    "source": "FinCEN",
-    "title": "FinCEN Identifies Nearly $13 Billion Linked to Suspected Digital Asset Scams Operated by Overseas Scam Centers",
-    "published_at": "2026-09-03T12:00:00Z",
-    "url": "https://www.fincen.gov/news/news-releases/fincen-identifies-nearly-13-billion-linked-suspected-digital-asset-scams",
-    "summary": "Urges Financial Institutions to be Vigilant and Report Suspicious ActivityWASHINGTON—Today, the U.S. Department of the Treasury’s Financial Crimes Enforcement Network (FinCEN) published an analysis and an alert to financial institutions to be vigilant to digital asset investment scams perpetrated by overseas scam centers. Today’s action is the latest in Treasury’s efforts to p…",
-    "smart_index": 138
-  },
-  {
-    "category": "Payments",
-    "source": "NACHA",
-    "title": "Nacha Announces dhango is a Nacha Preferred Partner for Risk and Fraud Prevention, Compliance, and Open Banking",
-    "published_at": "2026-09-03T00:00:00Z",
-    "url": "https://www.nacha.org/news/nacha-announces-dhango-nacha-preferred-partner-risk-and-fraud-prevention-compliance-and-open",
-    "summary": "",
-    "smart_index": 139
-  },
-  {
-    "category": "Federal Register",
-    "source": "Federal Register",
-    "title": "Privacy Act of 1974; System of Records",
-    "published_at": "2026-09-03T00:00:00Z",
-    "url": "https://www.federalregister.gov/documents/2026/09/03/2026-17995/privacy-act-of-1974-system-of-records",
-    "summary": "In accordance with the Privacy Act of 1974, as amended, the U.S. Small Business Administration (SBA, \"the Agency\") is modifying the system of records for the Disaster Loans Case Files, SBA 20 to add a new routine use that allows information in each system to be disclosed to the Department of the Treasury for purposes of identifying, preventing, or recouping improper payments t…",
-    "fr_tags": [
-      "agency:small-business-administration",
-      "type:notice"
-    ],
-    "fedreg_document_number": "2026-17995",
-    "smart_index": 140
-  },
-  {
-    "category": "Fintech Watch",
-    "source": "FIS",
-    "title": "FIS Launches Embedded Banking Platform, Letting Banks Deliver Accounts and Payments Inside Business Software",
-    "published_at": "2026-09-03T00:00:00Z",
-    "url": "https://www.investor.fisglobal.com/news-releases/news-release-details/fis-launches-embedded-banking-platform-letting-banks-deliver",
-    "summary": "",
-    "smart_index": 141
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Zombie firms in emerging Asia: domestic and cross border implications",
-    "published_at": "2026-09-03T00:00:00Z",
-    "url": "https://www.bis.org/publications/working-paper-1375-zombie-firms-emerging-asia-domestic-and-cross-border-implications",
-    "summary": "Using firm-bank linked data for 10 Asian emerging market economies (EMEs) over 2005–2021, we study the domestic and cross-border implications of zombie firms. We document three main findings.",
-    "smart_index": 142
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Simple, resilient and proportional: revisiting regulation for small banks",
-    "published_at": "2026-09-03T00:00:00Z",
-    "url": "https://www.bis.org/publications/fsi-insight-78-simple-resilient-and-proportional-revisiting-regulation-small-banks",
-    "summary": "Small banks are the backbone of local economies but have distinct business models and risk profiles compared to larger banks. Recognising these differences, the Basel Committee on Banking Supervision (BCBS) promotes proportionality in global banking standards, encouraging tailored requirements based on bank size, complexity, and risk profile. The BCBS does not define ‘small ba…",
-    "smart_index": 143
-  },
-  {
-    "category": "Compliance Watch",
-    "source": "TBA",
-    "title": "Agencies issue guidance about suspicious activity reports on customer communications",
-    "published_at": "2026-09-02T16:07:45Z",
-    "url": "https://www.texasbankers.com/agencies-issue-guidance-about-suspicious-activity-reports-on-customer-communications/",
-    "summary": "The Financial Crimes Enforcement Network and banking agencies issued a joint statement clarifying that banks can still speak with customers about potential fraud, account closures or other suspicious activity, even though confidentiality rules apply to suspicious activity reports. Last year, the Federal Reserve, FDIC, and Office of the Comptroller of the Currency asked the pub…",
-    "smart_index": 144
-  },
-  {
-    "category": "OFAC",
-    "source": "FinCEN",
-    "title": "FinCEN Reissues Order Requiring Transparency from MSBs Along Southwest Border",
-    "published_at": "2026-09-02T12:00:00Z",
-    "url": "https://www.fincen.gov/news/news-releases/fincen-reissues-order-requiring-transparency-msbs-along-southwest-border",
-    "summary": "WASHINGTON—Today, the U.S. Department of the Treasury’s Financial Crimes Enforcement Network (FinCEN) reissued a Geographic Targeting Order (GTO) to help law enforcement combat illicit activity and associated money laundering by Mexico-based cartels and other criminal actors along the southwest border of the United States.",
-    "smart_index": 145
-  },
-  {
-    "category": "OFAC",
-    "source": "FinCEN",
-    "title": "FinCEN, Agencies, Issue Joint Statement on Suspicious Activity Report Confidentiality Considerations Regarding Communications with Customers",
-    "published_at": "2026-09-02T12:00:00Z",
-    "url": "https://www.fincen.gov/news/news-releases/fincen-agencies-issue-joint-statement-suspicious-activity-report-confidentiality",
-    "summary": "Today, the U.S.",
-    "smart_index": 146
-  },
-  {
-    "category": "International Banking",
-    "source": "BIS",
-    "title": "Verifiable official statistics: a blockchain-based approach",
-    "published_at": "2026-09-02T00:00:00Z",
-    "url": "https://www.bis.org/publications/working-paper-1374-verifiable-official-statistics-blockchain-based-approach",
-    "summary": "International organisations including the Bank for International Settlements (BIS) have adopted SDMx (Statistical Data and Metadata) as the standard for exchanging official statistics. Trust in published data is essential for evidence-based policymaking. This paper shows how binding each SDMx dataset to its source using blockchain technology can enhance confidence in official…",
-    "smart_index": 147
-  },
-  {
-    "category": "Federal Register",
-    "source": "Federal Register",
-    "title": "Unsafe or Unsound Practices, Matters Requiring Attention",
-    "published_at": "2026-09-01T00:00:00Z",
-    "url": "https://www.federalregister.gov/documents/2026/09/01/2026-17823/unsafe-or-unsound-practices-matters-requiring-attention",
-    "summary": "The Office of the Comptroller of the Currency (OCC) and the Federal Deposit Insurance Corporation (FDIC) are adopting a final rule to define the term \"unsafe or unsound practice\" for purposes of section 8 of the Federal Deposit Insurance Act and to revise the supervisory framework for the issuance of matters requiring attention and other supervisory communications.",
-    "fr_tags": [
-      "agency:comptroller-of-the-currency",
-      "agency:federal-deposit-insurance-corporation",
-      "agency:treasury-department",
-      "type:rule"
-    ],
-    "fedreg_document_number": "2026-17823",
     "smart_index": 148
   },
   {
-    "category": "Payments",
-    "source": "NACHA",
-    "title": "New Rule Providing Clarity on Definition of IATs Takes Effect Sept. 18",
-    "published_at": "2026-09-01T00:00:00Z",
-    "url": "https://www.nacha.org/news/new-rule-providing-clarity-definition-iats-takes-effect-sept-18",
-    "summary": "",
+    "category": "Banking",
+    "source": "FRB",
+    "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
+    "published_at": "2026-09-30T13:00:00Z",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
+    "summary": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
     "smart_index": 149
   },
   {
     "category": "Payments",
-    "source": "NACHA",
-    "title": "New Funds Availability Requirements Take Effect Sept. 18",
-    "published_at": "2026-09-01T00:00:00Z",
-    "url": "https://www.nacha.org/news/new-funds-availability-requirements-take-effect-sept-18",
-    "summary": "",
+    "source": "FRB Payments",
+    "title": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
+    "published_at": "2026-09-30T13:00:00Z",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260930a.htm",
+    "summary": "Federal Reserve Board finalizes changes to enhance the transparency and public accountability of its stress test and reduce volatility in its stress test-related capital requirements",
     "smart_index": 150
   }
 ]
